@@ -1,0 +1,41 @@
+# --- Secrets : ne jamais publier ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- Systèmes et éditeurs ---
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# --- Laravel (api/) ---
+api/vendor/
+api/node_modules/
+api/public/build/
+api/public/hot
+api/public/storage
+api/storage/*.key
+api/bootstrap/cache/*.php
+api/.phpunit.result.cache
+
+# --- Flutter (mobile/) ---
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/build/
+mobile/.packages
+mobile/android/local.properties
+mobile/android/.gradle/
+mobile/ios/Pods/
+
+# --- Python (ai-service/) ---
+ai-service/.venv/
+ai-service/venv/
+__pycache__/
+*.pyc
+ai-service/models/*.joblib
