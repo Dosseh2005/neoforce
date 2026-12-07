@@ -16,7 +16,7 @@
 
 ## Checklist
 
-- [ ] La branche part de `develop` à jour
+- [ ] La branche part de `main` à jour
 - [ ] Le code se lance sans erreur
 - [ ] Les tests de la partie modifiée passent
 - [ ] Aucun secret (`.env`, clé API) dans les fichiers modifiés
