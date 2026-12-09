@@ -12,6 +12,8 @@ class DatabaseSeeder extends Seeder
 
     public function run(): void
     {
+        $this->call(EquipmentSeeder::class);
+
         User::factory()->admin()->create([
             'first_name' => 'Admin',
             'last_name' => 'NeoForce',

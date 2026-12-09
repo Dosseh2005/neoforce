@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Api\V1\AuthController;
+use App\Http\Controllers\Api\V1\EquipmentController;
 use App\Http\Controllers\Api\V1\PasswordResetController;
 use App\Http\Controllers\Api\V1\ProfileController;
 use Illuminate\Support\Facades\Route;
@@ -14,11 +15,14 @@ Route::prefix('v1')->group(function () {
     Route::middleware('auth:sanctum')->group(function () {
         Route::get('/me', [AuthController::class, 'me']);
         Route::post('/logout', [AuthController::class, 'logout']);
+        Route::get('/equipment', [EquipmentController::class, 'index']);
 
         Route::middleware('role:user')->group(function () {
             Route::post('/onboarding', [ProfileController::class, 'store']);
             Route::get('/profile', [ProfileController::class, 'show']);
             Route::patch('/profile', [ProfileController::class, 'update']);
+            Route::get('/profile/equipment', [EquipmentController::class, 'mine']);
+            Route::put('/profile/equipment', [EquipmentController::class, 'update']);
         });
     });
 });
