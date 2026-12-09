@@ -42,6 +42,11 @@ class User extends Authenticatable
         return $this->belongsToMany(Equipment::class, 'user_equipment');
     }
 
+    public function sensitiveZones(): BelongsToMany
+    {
+        return $this->belongsToMany(BodyZone::class, 'user_sensitive_zones');
+    }
+
     public function hasRole(Role ...$roles): bool
     {
         return in_array($this->role, $roles, true);

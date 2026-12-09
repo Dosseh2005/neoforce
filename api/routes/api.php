@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Api\V1\AuthController;
+use App\Http\Controllers\Api\V1\BodyZoneController;
 use App\Http\Controllers\Api\V1\EquipmentController;
 use App\Http\Controllers\Api\V1\PasswordResetController;
 use App\Http\Controllers\Api\V1\ProfileController;
@@ -16,6 +17,7 @@ Route::prefix('v1')->group(function () {
         Route::get('/me', [AuthController::class, 'me']);
         Route::post('/logout', [AuthController::class, 'logout']);
         Route::get('/equipment', [EquipmentController::class, 'index']);
+        Route::get('/body-zones', [BodyZoneController::class, 'index']);
 
         Route::middleware('role:user')->group(function () {
             Route::post('/onboarding', [ProfileController::class, 'store']);
@@ -23,6 +25,8 @@ Route::prefix('v1')->group(function () {
             Route::patch('/profile', [ProfileController::class, 'update']);
             Route::get('/profile/equipment', [EquipmentController::class, 'mine']);
             Route::put('/profile/equipment', [EquipmentController::class, 'update']);
+            Route::get('/profile/sensitive-zones', [BodyZoneController::class, 'mine']);
+            Route::put('/profile/sensitive-zones', [BodyZoneController::class, 'update']);
         });
     });
 });

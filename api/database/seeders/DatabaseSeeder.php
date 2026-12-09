@@ -12,7 +12,7 @@ class DatabaseSeeder extends Seeder
 
     public function run(): void
     {
-        $this->call(EquipmentSeeder::class);
+        $this->call([EquipmentSeeder::class, BodyZoneSeeder::class]);
 
         User::factory()->admin()->create([
             'first_name' => 'Admin',
