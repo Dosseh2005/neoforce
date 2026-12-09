@@ -4,6 +4,7 @@ use App\Http\Controllers\Api\V1\AccountController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\BodyZoneController;
 use App\Http\Controllers\Api\V1\EquipmentController;
+use App\Http\Controllers\Api\V1\ExerciseController;
 use App\Http\Controllers\Api\V1\PasswordResetController;
 use App\Http\Controllers\Api\V1\ProfileController;
 use Illuminate\Support\Facades\Route;
@@ -19,6 +20,9 @@ Route::prefix('v1')->group(function () {
         Route::post('/logout', [AuthController::class, 'logout']);
         Route::get('/equipment', [EquipmentController::class, 'index']);
         Route::get('/body-zones', [BodyZoneController::class, 'index']);
+        Route::get('/muscles', [ExerciseController::class, 'muscles']);
+        Route::get('/exercises', [ExerciseController::class, 'index']);
+        Route::get('/exercises/{exercise:slug}', [ExerciseController::class, 'show'])->name('exercises.show');
         Route::get('/account/export', [AccountController::class, 'export']);
         Route::delete('/account', [AccountController::class, 'destroy'])->middleware(['role:user,coach', 'throttle:5,1']);
 
