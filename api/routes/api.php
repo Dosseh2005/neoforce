@@ -23,6 +23,7 @@ Route::prefix('v1')->group(function () {
         Route::get('/muscles', [ExerciseController::class, 'muscles']);
         Route::get('/exercises', [ExerciseController::class, 'index']);
         Route::get('/exercises/{exercise:slug}', [ExerciseController::class, 'show'])->name('exercises.show');
+        Route::get('/exercises/{exercise:slug}/alternatives', [ExerciseController::class, 'alternatives']);
         Route::get('/account/export', [AccountController::class, 'export']);
         Route::delete('/account', [AccountController::class, 'destroy'])->middleware(['role:user,coach', 'throttle:5,1']);
 

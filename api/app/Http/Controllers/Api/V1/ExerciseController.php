@@ -8,6 +8,8 @@ use App\Http\Resources\ExerciseResource;
 use App\Http\Resources\MuscleResource;
 use App\Models\Exercise;
 use App\Models\Muscle;
+use App\Services\ExerciseAlternativeService;
+use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\AnonymousResourceCollection;
 use Illuminate\Support\Str;
 
@@ -42,6 +44,11 @@ class ExerciseController extends Controller
     public function show(Exercise $exercise): ExerciseResource
     {
         return new ExerciseResource($exercise->load(['muscles', 'equipment', 'bodyZones']));
+    }
+
+    public function alternatives(Request $request, Exercise $exercise, ExerciseAlternativeService $service): AnonymousResourceCollection
+    {
+        return ExerciseResource::collection($service->for($exercise, $request->user()));
     }
 
     public function muscles(): AnonymousResourceCollection
