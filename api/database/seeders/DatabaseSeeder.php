@@ -12,9 +12,22 @@ class DatabaseSeeder extends Seeder
 
     public function run(): void
     {
+        User::factory()->admin()->create([
+            'first_name' => 'Admin',
+            'last_name' => 'NeoForce',
+            'email' => 'admin@neoforce.test',
+        ]);
+
+        User::factory()->coach()->create([
+            'first_name' => 'Karim',
+            'last_name' => 'Coach',
+            'email' => 'coach@neoforce.test',
+        ]);
+
         User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+            'first_name' => 'Lina',
+            'last_name' => 'Martin',
+            'email' => 'user@neoforce.test',
         ]);
     }
 }
