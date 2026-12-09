@@ -1,0 +1,3051 @@
+[
+    {
+        "source": "wger",
+        "source_id": 12,
+        "language": "fr",
+        "slug": "adduction-de-hanche-assise",
+        "name": "Adduction de hanche assise",
+        "difficulty": "beginner",
+        "description": "Position de départ : asseyez-vous sur la machine, les genoux vers l'intérieur et contre les coussinets. Tirez la goupille pour libérer les coussinets. Saisissez les poignées sur les côtés.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/12/4a42cc6f-648d-40cc-a72a-c49dd47e1667.webp",
+        "image_author": "flori",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 41,
+        "language": "fr",
+        "slug": "rollout-abdominal-a-la-barre",
+        "name": "Rollout abdominal à la barre",
+        "difficulty": "intermediate",
+        "description": "Placez une barre au sol, à vos pieds. En vous penchant à partir de la taille, saisissez la barre en prise pronation à la largeur des épaules. Dans un mouvement lent et contrôlé, faites rouler la barre vers l'avant jusqu'à ce que votre dos soit droit. Faites rouler la barre en arrière en relevant les hanches et les fessiers pour revenir à la position de départ.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/41/34b37423-269f-43d4-9d29-d2a90eeaa6b4.png",
+        "image_author": "sevae",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "abs"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 50,
+        "language": "fr",
+        "slug": "extension-des-triceps-a-la-barre",
+        "name": "Extension des triceps à la barre",
+        "difficulty": "intermediate",
+        "description": "Placez la barre au-dessus de la tête, en prise pronation serrée. Abaissez les avant-bras derrière les bras en gardant les coudes pointés vers le haut. Tendez les avant-bras au-dessus de la tête. Abaissez et répétez.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/50/695ced5c-9961-4076-add2-cb250d01089e.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "triceps"
+            ],
+            "secondary": [
+                "shoulders",
+                "chest"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 73,
+        "language": "fr",
+        "slug": "developpe-couche",
+        "name": "Développé couché",
+        "difficulty": "intermediate",
+        "description": "Allongez-vous sur un banc, la barre doit se trouver directement au-dessus de vos yeux, les genoux légèrement fléchis et les pieds fermement posés au sol. Concentrez-vous, respirez profondément et saisissez la barre un peu plus large que la largeur des épaules. Descendez-la lentement jusqu'à ce qu'elle effleure brièvement votre poitrine à la hauteur des tétons. Poussez la barre vers le haut. Si vous vous entraînez avec une charge élevée, il est conseillé d'avoir un pareur qui peut vous aider à relever la barre si vous ne parvenez pas à la soulever seul. Avec la largeur de la prise, vous pouvez aussi contrôler quelle partie des pectoraux est davantage sollicitée :",
+        "steps": [
+            "prise large : muscles externes des pectoraux",
+            "prise serrée : muscles internes des pectoraux et triceps"
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/192/Bench-press-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": [
+                "shoulders",
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "barbell",
+            "bench"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 75,
+        "language": "fr",
+        "slug": "developpe-couche-avec-halteres",
+        "name": "Développé couché avec haltères",
+        "difficulty": "beginner",
+        "description": "Le mouvement est très similaire au développé couché avec une barre, mais le poids est ramené plus bas sur la poitrine. Tenez deux haltères et allongez-vous sur un banc. Tenez les haltères près de la poitrine et poussez-les vers le haut jusqu'à ce que les bras soient tendus. Laissez retomber les haltères lentement et de manière contrôlée.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/97/Dumbbell-bench-press-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": [
+                "shoulders",
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "bench",
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 76,
+        "language": "fr",
+        "slug": "developpe-couche-prise-serree",
+        "name": "Développé couché prise serrée",
+        "difficulty": "intermediate",
+        "description": null,
+        "steps": [
+            "Mise en place : Allongez-vous à plat sur le banc et saisissez la barre à la largeur des épaules (plus serré qu'un développé couché classique).",
+            "Descente : Abaissez la barre de façon contrôlée vers le bas de la poitrine.",
+            "Technique : Gardez les coudes bien serrés contre le torse, ne les laissez pas s'écarter.",
+            "Montée : Poussez la barre droit vers le haut en contractant vos triceps en fin de mouvement."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/88/Narrow-grip-bench-press-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "triceps"
+            ],
+            "secondary": [
+                "shoulders",
+                "chest"
+            ]
+        },
+        "equipment": [
+            "barbell",
+            "bench"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 79,
+        "language": "fr",
+        "slug": "tirages-hauts-buste-penche",
+        "name": "Tirages hauts buste penché",
+        "difficulty": "beginner",
+        "description": "Penchez-vous légèrement vers l'avant en tenant deux haltères. Tirez les haltères vers la poitrine en gardant les coudes aussi hauts que possible.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/79/da58dfbf-748a-461b-891e-3d6bc9cc4be2.png",
+        "image_author": "lakerbeezel",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "traps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 81,
+        "language": "fr",
+        "slug": "rowing-avec-halteres-buste-penche",
+        "name": "Rowing avec haltères buste penché",
+        "difficulty": "beginner",
+        "description": "Des haltères en main, penchez-vous au niveau des hanches jusqu'à ce que les mains pendent juste en dessous des genoux (position semblable à celle de départ du soulevé de terre jambes tendues). Gardez l'angle du haut du corps constant tout en contractant le grand dorsal pour tirer les coudes vers l'arrière, en rapprochant les omoplates en haut du mouvement. Essayez de ne pas vous redresser à chaque répétition, et vérifiez que les mains descendent bien sous les genoux à chaque répétition.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/81/a751a438-ae2d-4751-8d61-cef0e9292174.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bench",
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 83,
+        "language": "fr",
+        "slug": "rowing-buste-penche",
+        "name": "Rowing buste penché",
+        "difficulty": "intermediate",
+        "description": null,
+        "steps": [
+            "En tenant une barre en prise pronation (paumes tournées vers le bas), fléchissez légèrement les genoux et penchez le buste vers l'avant en vous inclinant au niveau de la taille, tout en gardant le dos droit, jusqu'à ce qu'il soit presque parallèle au sol. Conseil : veillez à garder la tête relevée. La barre doit pendre directement devant vous, vos bras étant perpendiculaires au sol et à votre buste. C'est votre position de départ.",
+            "Maintenant, en gardant le buste immobile, expirez et tirez la barre vers vous. Gardez les coudes près du corps et n'utilisez que les avant-bras pour tenir la charge. En position de contraction maximale, en haut, contractez les muscles du dos et maintenez une brève pause.",
+            "Inspirez ensuite et abaissez lentement la barre vers la position de départ.",
+            "Répétez pour le nombre de répétitions recommandé."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/109/Barbell-rear-delt-row-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": [
+                "shoulders",
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 84,
+        "language": "fr",
+        "slug": "rowing-penche-en-supination",
+        "name": "Rowing penché en supination",
+        "difficulty": "intermediate",
+        "description": "Identique au rowing classique, mais avec une prise inversée (les paumes pointant vers l'avant) : Saisissez la barre avec une prise large (un peu plus large que les épaules) et penchez-vous en avant. Votre haut du corps n'est pas tout à fait parallèle au sol, mais forme un léger angle. La poitrine reste sortie pendant tout l'exercice. Tirez maintenant la barre d'un mouvement rapide vers votre nombril, sans monter plus haut. Redescendez lentement à la position initiale. Ne donnez pas d'élan avec le corps et gardez les bras près du corps.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/110/Reverse-grip-bent-over-rows-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": [
+                "shoulders",
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 91,
+        "language": "fr",
+        "slug": "curl-biceps-a-la-barre",
+        "name": "Curl biceps à la barre",
+        "difficulty": "intermediate",
+        "description": "Tenez la barre à la largeur des épaules, le dos droit, les épaules légèrement en arrière, les bras tendus. Fléchissez les bras en montant la charge d'un mouvement rapide. Sans marquer de pause, redescendez la barre d'un mouvement lent et contrôlé. Ne laissez pas votre corps se balancer pendant l'exercice : tout le travail est effectué par les biceps, qui sont les seuls muscles qui doivent bouger (faites attention aux coudes).",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/74/Bicep-curls-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 92,
+        "language": "fr",
+        "slug": "curl-biceps-avec-halteres",
+        "name": "Curl biceps avec haltères",
+        "difficulty": "beginner",
+        "description": "Tenez deux haltères, les bras tendus, les mains le long du corps, les paumes tournées vers l'intérieur. Fléchissez les bras et montez la charge d'un mouvement rapide. En même temps, effectuez une rotation des bras de 90 degrés dès le tout début du mouvement. Au point le plus haut, tournez légèrement les charges davantage vers l'extérieur. Sans pause, redescendez-les lentement. Ne laissez pas votre corps se balancer pendant l'exercice : tout le travail est effectué par les biceps, qui sont les seuls muscles qui doivent bouger (faites attention aux coudes).",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/81/Biceps-curl-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 94,
+        "language": "fr",
+        "slug": "curl-biceps-avec-barre-sz",
+        "name": "Curl biceps avec barre SZ",
+        "difficulty": "intermediate",
+        "description": "Tenez la barre SZ à la largeur des épaules, le dos droit, les épaules légèrement en arrière, les bras tendus. Fléchissez les bras en montant la charge d'un mouvement rapide. Sans marquer de pause, redescendez la barre d'un mouvement lent et contrôlé. Ne laissez pas votre corps se balancer pendant l'exercice : tout le travail est effectué par les biceps, qui sont les seuls muscles qui doivent bouger (faites attention aux coudes).",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/94/6dee2f60-aea2-4f2d-9bf6-aef50c4f9483.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 95,
+        "language": "fr",
+        "slug": "curl-biceps-a-la-poulie",
+        "name": "Curl biceps à la poulie",
+        "difficulty": "beginner",
+        "description": "Tenez-vous à environ 30 à 40 cm de la poulie, les pieds fermement posés au sol. Saisissez la barre et soulevez la charge d'un mouvement rapide. Abaissez la charge lentement et de façon contrôlée, comme pour les curls avec haltères.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/129/Standing-biceps-curl-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 129,
+        "language": "fr",
+        "slug": "exercice-de-developpe-pectoral-a-la-machine",
+        "name": "Exercice de développé pectoral à la machine",
+        "difficulty": "beginner",
+        "description": "Il offre un moyen efficace mais simple de travailler le haut du corps. Sans poids à équilibrer ni technique complexe à maîtriser, le développé pectoral vous laisse libre de vous concentrer sur votre entraînement.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/129/b263c968-e067-4750-916a-d8758a7df23e.webp",
+        "image_author": "roneydya",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 135,
+        "language": "fr",
+        "slug": "butterfly",
+        "name": "Butterfly",
+        "difficulty": "beginner",
+        "description": "Asseyez-vous sur la machine à butterfly, les pieds bien en contact avec le sol, les bras en position parallèle au sol. Rapprochez vos bras jusqu'à ce que les poignées soient pratiquement jointes (mais sans qu'elles se touchent !). Revenez lentement. Les poids doivent rester en permanence en suspension.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/98/Butterfly-machine-2.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": [
+                "shoulders"
+            ]
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 142,
+        "language": "fr",
+        "slug": "rotation-externe-a-la-poulie",
+        "name": "Rotation externe à la poulie",
+        "difficulty": "beginner",
+        "description": "Étapes :",
+        "steps": [
+            "Commencez par fixer un élastique autour d'un poteau ou dans un endroit sûr où il ne se détachera pas, à hauteur du coude.",
+            "Placez-vous sur le côté de l'élastique et, avec la main opposée à l'élastique, tendez le bras et saisissez la poignée.",
+            "Ramenez l'élastique vers votre poitrine en gardant le coude plié à un angle de 90 degrés, puis tournez lentement votre bras vers l'arrière de manière à effectuer une rotation externe.",
+            "Continuez vers l'extérieur aussi loin que possible afin de ressentir un étirement dans vos épaules, maintenez la position le temps d'un décompte, puis revenez à la position de départ.",
+            "Répétez pour autant de répétitions et de séries que vous le souhaitez."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/142/b84ecc74-b636-48c3-9f42-b725b8a584ae.webp",
+        "image_author": "gustavo5",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 146,
+        "language": "fr",
+        "slug": "extension-des-mollets-a-la-presse-a-cuisses",
+        "name": "Extension des mollets à la presse à cuisses",
+        "difficulty": "beginner",
+        "description": "Placez la pointe de vos pieds sur le plateau d'une presse à cuisses en extension. Utilisez vos mollets pour pousser la charge en tendant les pieds et les orteils en pointe, puis revenez à une position détendue. Cet exercice développe la masse et la force des muscles gastrocnémien et soléaire aussi bien, sinon mieux, que n'importe quel exercice pour les mollets.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/146/8b284904-d072-4381-a256-4c81d8fd9c1f.png",
+        "image_author": "nate303303",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "calves"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "ankles"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 152,
+        "language": "fr",
+        "slug": "traction-en-supination",
+        "name": "Traction en supination",
+        "difficulty": "intermediate",
+        "description": "La traction en supination est un exercice de musculation. On le pratique fréquemment dans le but de renforcer des muscles comme le grand dorsal et les biceps, qui assurent respectivement l'extension de l'épaule et la flexion du coude. Dans ce mouvement, les paumes sont tournées vers le corps. Il s'agit d'une forme de traction dont l'amplitude de mouvement est définie par rapport au menton de la personne.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/152/6c1a7459-266d-491a-bd50-7cbaea2bc771.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "biceps",
+                "back"
+            ],
+            "secondary": [
+                "traps"
+            ]
+        },
+        "equipment": [
+            "pull_up_bar"
+        ],
+        "body_zones": [
+            "elbows",
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 158,
+        "language": "fr",
+        "slug": "tirage-vertical-prise-serree",
+        "name": "Tirage vertical prise serrée",
+        "difficulty": "beginner",
+        "description": "Saisissez la barre de tirage, les mains plus rapprochées que la largeur des épaules, les paumes tournées vers l'extérieur. Penchez-vous légèrement en arrière. Tirez la barre vers votre poitrine en gardant les coudes près des flancs pendant la descente. Rapprochez vos épaules en arrière à la fin du mouvement.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/158/0d51a0f2-622f-434b-beb8-1a003c54712a.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 161,
+        "language": "fr",
+        "slug": "pullover-avec-haltere-en-travers-du-banc",
+        "name": "Pullover avec haltère en travers du banc",
+        "difficulty": "beginner",
+        "description": "Saisissez un haltère de poids modéré de manière à ce que vos paumes soient à plat contre la face inférieure des disques supérieurs et que vos pouces entourent la barre. Allongez-vous sur le dos en travers d'un banc plat, de sorte que seuls le haut de votre dos et vos épaules soient en contact avec le banc. Vos pieds doivent être écartés d'environ la largeur des épaules et votre tête doit pendre légèrement vers le bas. L'haltère étant tenu à bout de bras directement au-dessus de votre poitrine, fléchissez les bras d'environ 15 degrés et gardez-les fléchis pendant tout le mouvement. Abaissez lentement l'haltère vers l'arrière et vers le bas en décrivant un arc de cercle, jusqu'à la position la plus basse confortablement possible. Relevez-le lentement le long du même arc jusqu'au point de départ, puis répétez le nombre de répétitions requis.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/161/b9b1803e-2817-40bf-8ac7-e398ca86d8b4.png",
+        "image_author": "powerade69",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "back",
+                "chest"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 167,
+        "language": "fr",
+        "slug": "abdominaux",
+        "name": "Abdominaux",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Allongez-vous sur le sol, face contre terre, genoux pliés.",
+            "Courbez les épaules vers le bassin. Les mains peuvent être derrière ou à côté du cou ou croisées sur la poitrine.",
+            "Répétez"
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/91/Crunches-1.png",
+        "image_author": "wger.de",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "abs"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 171,
+        "language": "fr",
+        "slug": "crunchs-sur-banc-incline",
+        "name": "Crunchs sur banc incliné",
+        "difficulty": "beginner",
+        "description": "Allongez-vous sur le dos sur un banc incliné, les pieds à une extrémité du banc. Demandez à un partenaire ou utilisez un autre moyen (une barre, etc.) pour les maintenir en place, vos mains derrière la tête. À partir de cette position, relevez le haut du corps jusqu'à ce que votre tête ou vos coudes touchent vos genoux. Effectuez ce mouvement en enroulant le dos.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/56/Decline-crunch-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "abs"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bench"
+        ],
+        "body_zones": [
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 184,
+        "language": "fr",
+        "slug": "souleves-de-terre",
+        "name": "Soulevés de terre",
+        "difficulty": "intermediate",
+        "description": "Tenez-vous fermement debout, les pieds un peu plus écartés que la largeur des épaules. Placez-vous directement derrière la barre, qui doit à peine toucher votre tibia, les pieds légèrement orientés vers l'extérieur. Penchez-vous en gardant le dos droit, les genoux eux aussi légèrement vers l'extérieur. Saisissez la barre avec une prise à largeur d'épaules, une main en pronation, l'autre en supination. Tirez la charge vers le haut. Au point le plus haut, creusez légèrement le dos et tirez la barre vers l'arrière. Tenez cette position 1 ou 2 secondes. Redescendez en veillant à ne pas arrondir le dos. Une fois en bas, vous pouvez soit repartir dès que les poids touchent le sol, soit marquer une pause, selon la charge.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/184/1709c405-620a-4d07-9658-fade2b66a2df.jpeg",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": [
+                "glutes"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 185,
+        "language": "fr",
+        "slug": "developpe-couche-decline-a-la-barre",
+        "name": "Développé couché décliné à la barre",
+        "difficulty": "intermediate",
+        "description": "Allongez-vous sur un banc décliné, la barre doit se trouver directement au-dessus de vos yeux, les genoux légèrement fléchis et les pieds fermement posés au sol. Concentrez-vous, respirez profondément et saisissez la barre un peu plus large que la largeur des épaules. Abaissez-la lentement jusqu'à ce qu'elle effleure brièvement votre poitrine à la hauteur des mamelons. Poussez la barre vers le haut.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/100/Decline-bench-press-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell",
+            "bench"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 194,
+        "language": "fr",
+        "slug": "dips",
+        "name": "Dips",
+        "difficulty": "beginner",
+        "description": "Le dip est un exercice de musculation pour le haut du corps. Les dips à prise serrée, à largeur d'épaules, sollicitent principalement les triceps, les principaux muscles synergistes étant le deltoïde antérieur, les muscles pectoraux (sternal, claviculaire et petit pectoral) et les rhomboïdes du dos (dans cet ordre).[1] Un entraînement bras écartés met davantage l'accent sur les pectoraux, de la même manière qu'un développé couché à prise large sollicite davantage les pectoraux et moins les triceps.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/194/34600351-8b0b-4cb0-8daa-583537be15b0.png",
+        "image_author": "cshep442",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "chest",
+                "triceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "shoulders",
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 197,
+        "language": "fr",
+        "slug": "dips-entre-deux-bancs",
+        "name": "Dips entre deux bancs",
+        "difficulty": "beginner",
+        "description": "Disposez deux bancs suffisamment éloignés l'un de l'autre pour que vous puissiez vous appuyer sur l'un avec les mains tout en parvenant tout juste à atteindre l'autre avec les pieds. Les jambes restent complètement tendues pendant l'exercice. Les coudes orientés vers l'arrière, fléchissez-les autant que possible. Repoussez-vous vers le haut, mais sans tendre complètement les bras.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/83/Bench-dips-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "triceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bench"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 203,
+        "language": "fr",
+        "slug": "squat-goblet-avec-haltere",
+        "name": "Squat goblet avec haltère",
+        "difficulty": "beginner",
+        "description": "Saisissez l'haltère des deux mains, au niveau des bords des disques supérieurs. Tenez l'haltère devant la poitrine, près du torse. Placez les pieds à environ la largeur des épaules, en gardant les genoux légèrement fléchis. Descendez en squat jusqu'à ce que les cuisses soient parallèles au sol. Gardez le dos droit, fléchissez et reculez les hanches pour que les genoux restent au-dessus des pieds. Remontez en gardant les genoux légèrement fléchis. Répétez. Gardez le poids du corps sur les talons et regardez devant vous ou légèrement vers le haut afin de garder le dos droit.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/203/1c052351-2af0-4227-aeb0-244008e4b0a8.jpeg",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "quadriceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 204,
+        "language": "fr",
+        "slug": "curl-incline-aux-halteres",
+        "name": "Curl incliné aux haltères",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Installation : Réglez un banc ajustable sur une inclinaison d'environ 45 à 60 degrés.",
+            "Position de départ : Asseyez-vous en appui contre le banc, un haltère dans chaque main. Laissez vos bras pendre à la verticale vers le sol, les paumes tournées vers l'avant (prise en supination).",
+            "Le curl : En gardant les bras immobiles et les épaules plaquées contre le banc, expirez et enroulez les poids vers vos épaules.",
+            "Contraction maximale : Contractez fortement vos biceps en haut du mouvement, en veillant à ce que vos coudes ne basculent pas vers l'avant.",
+            "La descente : Inspirez et abaissez lentement les haltères jusqu'à la position de départ, en gardant un contrôle total et en ressentant l'étirement dans les biceps."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/204/f1dbf953-4f0c-4a92-8927-a06b932489b1.webp",
+        "image_author": "gustavo5",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 206,
+        "language": "fr",
+        "slug": "fentes-marchees-avec-halteres",
+        "name": "Fentes marchées avec haltères",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Position de départ : Tenez-vous debout, les pieds écartés de la largeur des hanches, les mains sur les hanches ou tenant des haltères le long du corps.",
+            "Le pas : Faites un grand pas en avant avec la jambe droite.",
+            "La descente : Abaissez vos hanches jusqu'à ce que les deux genoux soient pliés à environ 90 degrés.",
+            "La transition : Poussez à travers le talon avant pour vous redresser, en ramenant le pied arrière vers l'avant pour enchaîner directement sur la fente suivante."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/113/Walking-lunges-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "quadriceps"
+            ],
+            "secondary": [
+                "glutes"
+            ]
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 238,
+        "language": "fr",
+        "slug": "ecarte-aux-halteres",
+        "name": "Écarté aux haltères",
+        "difficulty": "beginner",
+        "description": "Prenez deux haltères et allongez-vous sur un banc, veillez à ce que les pieds soient fermement posés au sol et à ce que votre dos ne soit pas cambré, mais bien en contact avec le banc. Les bras sont tendus devant vous, à environ la largeur des épaules. Fléchissez maintenant légèrement les bras et écartez-les sur le côté par un mouvement en demi-cercle. Sans modifier l'angle du coude, ramenez-les vers le haut d'un mouvement fluide.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/238/2fc242d3-5bdd-4f97-99bd-678adb8c96fc.png",
+        "image_author": "cshep442",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 246,
+        "language": "fr",
+        "slug": "barre-au-front-a-la-barre-ez",
+        "name": "Barre au front à la barre EZ",
+        "difficulty": "intermediate",
+        "description": "Tenez la barre EZ et allongez-vous sur un banc plat de manière à ce qu'environ un quart de votre tête dépasse du bord. Tendez les bras avec la barre, puis fléchissez-les pour abaisser la barre. Juste avant qu'elle ne touche votre front, repoussez-la vers le haut. Prêtez attention à vos coudes et à vos bras : seuls les triceps travaillent, le reste des bras ne doit pas bouger.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/84/Lying-close-grip-triceps-press-to-chin-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "triceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bench",
+            "barbell"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 256,
+        "language": "fr",
+        "slug": "elevations-frontales",
+        "name": "Élévations frontales",
+        "difficulty": "intermediate",
+        "description": "Pour exécuter l'exercice, le pratiquant se tient debout, les pieds à la largeur des épaules, des poids ou des poignées élastiques tenus le long du corps avec une prise en pronation. Le mouvement consiste à monter les bras devant le corps jusqu'à la hauteur des yeux, en ne conservant qu'une légère flexion du coude. Cela isole le deltoïde antérieur (avant de l'épaule) et utilise le deltoïde antérieur pour soulever la charge. Lors du mouvement, il est important de garder le corps immobile afin que le deltoïde antérieur soit pleinement sollicité ; si la charge ne peut être soulevée en restant immobile, c'est qu'elle est trop lourde et qu'un poids plus léger est nécessaire. Il est important de conserver une légère flexion du coude pendant le mouvement, car garder le coude verrouillé ajoute une contrainte sur l'articulation et pourrait causer une blessure. Une prise neutre, semblable à celle utilisée pour le curl marteau, peut également être employée. Dans cette variante, la charge est de nouveau montée à hauteur des yeux, mais selon un angle de 45 degrés par rapport à l'avant du corps. Cela peut être bénéfique pour les personnes souffrant de blessures à l'épaule, en particulier celles liées à la coiffe des rotateurs.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/256/b7def5bc-2352-499b-b9e5-fff741003831.png",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell",
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 265,
+        "language": "fr",
+        "slug": "pont-fessier",
+        "name": "Pont fessier",
+        "difficulty": "beginner",
+        "description": "Allongez-vous sur le dos, les hanches et les genoux fléchis, les pieds au sol. À partir de cette position, soulevez les fessiers du sol jusqu'à ce que votre corps forme une ligne droite des genoux aux épaules. Pour rendre l'exercice plus intense, vous pouvez ajouter du poids en laissant reposer une barre sur vos hanches pendant que vous effectuez le mouvement, ou vous pouvez poser vos pieds sur une surface légèrement plus haute, comme une marche ou un banc.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/265/7528acb4-b2cc-4b75-b6ae-d514cbd4f78b.png",
+        "image_author": "tdprice12",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes"
+            ],
+            "secondary": [
+                "hamstrings"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 272,
+        "language": "fr",
+        "slug": "curls-marteau",
+        "name": "Curls marteau",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Départ : Tenez les haltères le long du corps, les paumes tournées vers le torse.",
+            "Curl : Montez les poids vers vos épaules en conservant la prise neutre (comme si vous teniez un marteau).",
+            "Contraction : Contractez les biceps en haut sans avancer les coudes.",
+            "Descente : Revenez lentement à la position de départ en gardant un contrôle total."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/86/Bicep-hammer-curl-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 275,
+        "language": "fr",
+        "slug": "curl-marteau-a-la-poulie",
+        "name": "Curl marteau à la poulie",
+        "difficulty": "beginner",
+        "description": "Saisissez une poignée de poulie dans les mains (paumes parallèles, l'une face à l'autre), le corps droit. Fléchissez les bras et montez la charge d'un mouvement rapide. Sans aucune pause, redescendez-la d'un mouvement lent et contrôlé, mais sans tendre complètement les bras. Ne balancez pas votre corps pendant l'exercice, les biceps doivent effectuer tout le travail ici. Les coudes restent le long du corps et ne bougent pas.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/138/Hammer-curls-with-rope-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 282,
+        "language": "fr",
+        "slug": "pompe-en-equilibre-sur-les-mains",
+        "name": "Pompe en équilibre sur les mains",
+        "difficulty": "beginner",
+        "description": "La pompe en équilibre sur les mains, également appelée pompe verticale ou pompe inversée, est un type d'exercice de pompe où le corps est positionné en équilibre sur les mains. Pour un véritable équilibre, l'exercice est réalisé en autonomie, en suspension dans l'air. Afin de développer la force jusqu'à acquérir un équilibre suffisant, les pieds sont souvent placés contre un mur, tenus par un partenaire ou maintenus d'une autre façon pour éviter la chute. Les pompes en équilibre sur les mains exigent une force considérable, ainsi que de l'équilibre et du contrôle si elles sont exécutées en autonomie.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/282/f6121ac9-330e-4ed7-8219-91ce246bf871.png",
+        "image_author": "BFad07",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "triceps"
+            ],
+            "secondary": [
+                "traps"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "shoulders",
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 285,
+        "language": "fr",
+        "slug": "sauts-genoux-hauts",
+        "name": "Sauts genoux hauts",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Commencez avec les jambes légèrement plus écartées que la largeur des épaules",
+            "Descendez en squat au poids du corps",
+            "Arrivé au point bas du squat, propulsez-vous explosivement vers le haut en sautant tout en ramenant simultanément les genoux vers la poitrine en plein vol. Gardez les genoux ramenés jusqu'au sommet de votre saut.",
+            "Réceptionnez-vous sur les deux pieds, en veillant à ne pas verrouiller les genoux afin d'éviter une tension excessive sur vos articulations. Enchaînez sur la répétition suivante aussi rapidement que possible, mais toujours avec contrôle."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/285/4141e8b2-d9f2-4597-8ef0-7768127fd0ec.png",
+        "image_author": "nate303303",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings",
+                "calves",
+                "quadriceps"
+            ],
+            "secondary": [
+                "abs"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back",
+            "ankles",
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 294,
+        "language": "fr",
+        "slug": "hip-thrust",
+        "name": "Hip thrust",
+        "difficulty": "intermediate",
+        "description": "La barre doit reposer directement sur le haut de vos cuisses, juste en dessous de l'aine. Vos pieds doivent se trouver directement sous vos genoux. Poussez vos hanches vers le haut de manière à former une ligne droite de vos genoux jusqu'à vos épaules. Utilisez un coussin pour plus de confort.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/294/dadbda04-7720-4f0f-8dd6-2d6c919bf875.webp",
+        "image_author": "gustavo5",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell",
+            "bench"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 297,
+        "language": "fr",
+        "slug": "hollow-hold",
+        "name": "Hollow hold",
+        "difficulty": "beginner",
+        "description": "Installez-vous sur un tapis et allongez-vous sur le dos. Contractez les abdominaux, tendez les bras et les jambes et levez-les (votre tête et vos épaules sont également relevées). Veillez à ce que le bas de votre dos reste en contact avec le tapis.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/297/b10d3341-baa8-49ab-b462-5b3529389aac.png",
+        "image_author": "Behrooz",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "abs"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 301,
+        "language": "fr",
+        "slug": "extensions-lombaires-hyperextensions",
+        "name": "Extensions lombaires (hyperextensions)",
+        "difficulty": "beginner",
+        "description": "Allongez-vous sur le coussin du banc à lombaires, le nombril au niveau du bord avant, en laissant le haut du corps pendre librement. Contractez tous les muscles de votre dos et relevez le buste jusqu'à l'horizontale, mais pas plus haut. Redescendez lentement, en maintenant une contraction musculaire régulière et continue.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/301/b5007ea0-4544-4c26-b34a-96d987c7c0cd.webp",
+        "image_author": "gustavo5",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "traps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 308,
+        "language": "fr",
+        "slug": "ecarte-incline-aux-halteres",
+        "name": "Écarté incliné aux haltères",
+        "difficulty": "beginner",
+        "description": "Utilisez un banc incliné. Tenez les haltères tendus sur les côtés, les coudes légèrement fléchis. Rapprochez les bras au-dessus de vous, en conservant l'angle des coudes fixe.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/308/2ca22a0a-9843-4bb4-9d12-faf5c8c89180.jpg",
+        "image_author": "yuhonas/free-exercise-db",
+        "image_license": "CC0",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells",
+            "bench"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 320,
+        "language": "fr",
+        "slug": "sauts-en-etoile",
+        "name": "Sauts en étoile",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Debout, pieds joints et bras le long du corps",
+            "Sauter jusqu'à une position où les jambes sont écartées et les mains se touchent au-dessus de la tête.",
+            "Répétez"
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/320/6c9124b6-3551-47a8-9c22-20141c8b9c53.png",
+        "image_author": "student1234",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "quadriceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 323,
+        "language": "fr",
+        "slug": "ecarte-a-la-poulie-cable-cross-over",
+        "name": "Écarté à la poulie (cable cross-over)",
+        "difficulty": "beginner",
+        "description": "Commencez avec les câbles à environ hauteur d'épaules, un dans chaque main. Faites un pas en avant de manière à ce qu'un pied soit devant l'autre, pour la stabilité et pour que les câbles soient sous tension. Amenez les mains l'une vers l'autre devant vous. Essayez de faire en sorte que vos mains se chevauchent (de façon à ce que les câbles se croisent) de quelques centimètres.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/71/Cable-crossover-2.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": [
+                "shoulders"
+            ]
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 348,
+        "language": "fr",
+        "slug": "elevations-laterales",
+        "name": "Élévations latérales",
+        "difficulty": "beginner",
+        "description": "Cet exercice sollicite le deltoïde de l'épaule. Le mouvement débute bras tendus, les mains tenant des poids le long du corps ou devant le corps. Le corps est légèrement penché vers l'avant, les hanches et les genoux un peu fléchis. Les bras sont gardés tendus ou légèrement fléchis, et montés selon un arc de mouvement dans le plan frontal qui se termine lorsque les mains arrivent approximativement à hauteur des épaules. Les poids sont redescendus à la position de départ, ce qui complète une répétition. Avec une poulie, le pratiquant se place de manière à ce que son plan frontal soit aligné avec la poulie, qui se trouve au niveau du sol ou à proximité.[9] L'exercice peut être réalisé une épaule à la fois (l'autre main servant à stabiliser le corps contre la charge déplacée), ou des deux mains simultanément si deux poulies parallèles sont disponibles.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/148/lateral-dumbbell-raises-large-2.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 349,
+        "language": "fr",
+        "slug": "tirage-lateral-a-la-poulie-a-un-bras",
+        "name": "Tirage latéral à la poulie, à un bras",
+        "difficulty": "beginner",
+        "description": "Réglez la poulie à hauteur de la taille, commencez le bras en travers du ventre puis déplacez la main vers l'autre côté en l'éloignant, un bras à la fois.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/349/9d969203-9cb6-4d47-9c31-fef53bfe1de5.png",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 364,
+        "language": "fr",
+        "slug": "leg-curl",
+        "name": "Leg curl",
+        "difficulty": "beginner",
+        "description": "Le leg curl, également appelé curl des ischio-jambiers, est un exercice d'isolation qui cible les ischio-jambiers. L'exercice consiste à fléchir la partie basse de la jambe contre une résistance, en direction des fessiers. D'autres exercices peuvent être utilisés pour renforcer les ischio-jambiers, comme le glute-ham raise et le soulevé de terre.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/364/b318dde9-f5f2-489f-940a-cd864affb9e3.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings",
+                "glutes"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 365,
+        "language": "fr",
+        "slug": "leg-curl-allonge",
+        "name": "Leg curl (allongé)",
+        "difficulty": "beginner",
+        "description": "Allongez-vous sur un banc et placez vos mollets derrière le rouleau (de préférence en appui autour du bas des mollets). Maintenez une prise sur les poignées pour bien stabiliser le corps. Fléchissez vos jambes en montant la charge, puis revenez lentement. Pendant l'exercice, le corps ne doit pas bouger, tout le travail est effectué par les jambes.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/365/ee228556-1fc1-4c0b-8b85-839d24e2675e.webp",
+        "image_author": "gustavo5",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 369,
+        "language": "fr",
+        "slug": "extension-des-jambes-leg-extension",
+        "name": "Extension des jambes (leg extension)",
+        "difficulty": "beginner",
+        "description": "L'extension des jambes est un exercice de musculation avec résistance qui cible les quadriceps des jambes. L'exercice se réalise à l'aide d'une machine appelée machine à extension des jambes. Il existe différents fabricants de ces machines et chacune est légèrement différente. La plupart des salles de sport et de musculation disposent de cette machine dans leurs installations. L'extension des jambes est un exercice isolé qui cible un groupe musculaire spécifique, les quadriceps. Il ne doit pas être considéré comme un entraînement complet des jambes, comme le squat ou le soulevé de terre. L'exercice consiste à fléchir la jambe au niveau du genou et à tendre les jambes, puis à les redescendre à la position initiale.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/369/3f31c84f-a6d9-4476-924e-c3766f006798.webp",
+        "image_author": "gustavo5",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "quadriceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 371,
+        "language": "fr",
+        "slug": "presse-a-cuisses",
+        "name": "Presse à cuisses",
+        "difficulty": "beginner",
+        "description": "La presse à cuisses est un exercice de musculation dans lequel on pousse un poids ou une résistance loin de soi à l'aide des jambes.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/371/d2136f96-3a43-4d4c-9944-1919c4ca1ce1.webp",
+        "image_author": "BFad07",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings",
+                "calves",
+                "glutes",
+                "quadriceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back",
+            "ankles",
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 373,
+        "language": "fr",
+        "slug": "presse-a-cuisses-serree",
+        "name": "Presse à cuisses (serrée)",
+        "difficulty": "beginner",
+        "description": "L'exercice est très similaire à la presse à cuisses large : Asseyez-vous sur la machine et placez vos pieds sur la plateforme suffisamment écartés pour pouvoir tout juste glisser un autre pied entre eux. Les pieds sont parallèles et pointent vers le haut. Abaissez le poids jusqu'à ce que les genoux forment un angle droit. Repoussez immédiatement la plateforme vers le haut, sans aucune pause. En position basse, les genoux pointent légèrement vers l'extérieur et le mouvement doit toujours rester fluide.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/373/60e2aa21-1910-40d3-9fed-babfee06dd48.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "quadriceps"
+            ],
+            "secondary": [
+                "glutes"
+            ]
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 377,
+        "language": "fr",
+        "slug": "releves-de-jambes-allonge",
+        "name": "Relevés de jambes, allongé",
+        "difficulty": "beginner",
+        "description": "Allongez-vous sur un banc et tenez-vous au dossier avec les mains pour rester stable. Gardez vos jambes tendues et levez-les jusqu'à ce qu'elles forment un angle d'environ 45°. Marquez une courte pause d'une seconde et redescendez lentement à la position initiale. Pour augmenter l'intensité, vous pouvez marquer une pause plus longue de 7 secondes toutes les 5 répétitions.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/125/Leg-raises-2.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "abs"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 394,
+        "language": "fr",
+        "slug": "tirage-a-la-poulie-basse-rowing-bas",
+        "name": "Tirage à la poulie basse (rowing bas)",
+        "difficulty": "beginner",
+        "description": "Asseyez-vous, posez les pieds sur les cales d'appui et saisissez la barre avec une prise large. Tirez la charge d'un mouvement rapide vers votre nombril, et non plus haut. Pendant le mouvement, gardez les bras et les coudes près du corps. Vos épaules sont resserrées. Laissez redescendre la charge lentement jusqu'à ce que vos bras soient complètement tendus.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/394/5e0c015f-9e4c-4034-beea-b0afbf15d0bd.png",
+        "image_author": "wger.de",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": [
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 418,
+        "language": "fr",
+        "slug": "developpe-militaire-a-la-barre-ez",
+        "name": "Développé militaire à la barre EZ",
+        "difficulty": "intermediate",
+        "description": "Sur une barre EZ, placez vos mains à l'extérieur de chaque courbure et tenez-vous debout, les bras tendus vers le bas, paumes tournées vers vos jambes. Tirez la barre vers votre poitrine (en pliant les bras au niveau des coudes), puis poussez la barre au-dessus de votre tête (bras aussi tendus que possible). Ramenez la barre vers votre poitrine en abaissant vos bras par les coudes. Ramenez la barre à sa position d'origine (debout, les bras tendus vers le bas, paumes tournées vers vos jambes).",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/418/fa2a2207-43cb-4dc0-bc2a-039e32544790.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": [
+                "traps",
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 427,
+        "language": "fr",
+        "slug": "crunchs-negatifs",
+        "name": "Crunchs négatifs",
+        "difficulty": "beginner",
+        "description": "Asseyez-vous sur le banc décliné et bloquez vos jambes. Croisez les bras sur la poitrine et relevez le haut du corps par un mouvement d'enroulement, puis redescendez sans pause et par un mouvement lent. Ne laissez pas votre tête bouger pendant l'exercice.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/93/Decline-crunch-1.png",
+        "image_author": "wger.de",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "abs"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 454,
+        "language": "fr",
+        "slug": "pompes-piquees",
+        "name": "Pompes piquées",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/454/447f3c17-405f-46e0-b138-65c2a8caaab0.png",
+        "image_author": "Nash",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": [
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 456,
+        "language": "fr",
+        "slug": "pistol-squats-gauches",
+        "name": "Pistol squats gauches",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Tenez-vous debout sur une jambe, l'autre jambe droite et légèrement en avant",
+            "Pliez lentement un genou, descendez en position accroupie et gardez votre dos et votre autre jambe droits",
+            "Soulevez-vous lentement du squat, en redressant le genou plié et en gardant l'autre jambe droite",
+            "Répéter"
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/456/3b681e59-377b-40db-9113-ca5873ce084b.jpg",
+        "image_author": "wakanda90",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings",
+                "glutes"
+            ],
+            "secondary": [
+                "shoulders",
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 458,
+        "language": "fr",
+        "slug": "planche-pour-les-avant-bras",
+        "name": "Planche pour les avant-bras",
+        "difficulty": "beginner",
+        "description": "Position de départ : Étapes :",
+        "steps": [
+            "Commencez à quatre pattes.Les bras doivent être pliés à angle droit, les épaules au-dessus des coudes.Le dos doit être droit, le corps entier en ligne droite.",
+            "Maintenez cette position."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/458/b7bd9c28-9f1d-4647-bd17-ab6a3adf5770.png",
+        "image_author": "utkb",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "abs"
+            ],
+            "secondary": [
+                "biceps",
+                "quadriceps",
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 465,
+        "language": "fr",
+        "slug": "curls-au-pupitre",
+        "name": "Curls au pupitre",
+        "difficulty": "intermediate",
+        "description": "Placez la barre EZ sur les supports devant le banc Larry Scott. Penchez-vous au-dessus du banc et saisissez la barre EZ, paumes vers le haut. Asseyez-vous sur le siège du banc Larry Scott de sorte que vos bras reposent sur le coussin et que votre poitrine soit appuyée contre le coussin. Abaissez le poids jusqu'à ce que vos coudes soient déployés et vos bras tendus. Remontez le poids jusqu'au point de départ en contractant les biceps. Répétez.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/193/Preacher-curl-3-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 475,
+        "language": "fr",
+        "slug": "tractions",
+        "name": "Tractions",
+        "difficulty": "intermediate",
+        "description": "Prenez la barre de traction avec les deux mains écartées. En gardant la poitrine en avant, tirez avec vos bras jusqu’à ce que votre mentons atteigne la barre. Controlez le mouvement lors de la montée et de la descente.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/475/b0554016-16fd-4dbe-be47-a2a17d16ae0e.jpg",
+        "image_author": "Imobard",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": [
+                "shoulders",
+                "biceps",
+                "traps"
+            ]
+        },
+        "equipment": [
+            "pull_up_bar"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 478,
+        "language": "fr",
+        "slug": "push-press",
+        "name": "Push press",
+        "difficulty": "intermediate",
+        "description": "Amenez vos haltères sur vos épaules par un mouvement d'épaulé, paumes tournées vers l'intérieur. Inspirez et gainez votre sangle abdominale (image 1). Fléchissez les genoux et utilisez vos jambes pour aider (image 2) à pousser vos haltères au-dessus de la tête. Redescendez-les sous contrôle, à un rythme lent, jusqu'à vos épaules, puis répétez.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/478/70a2d72c-a822-45f3-8de2-54ea85951b84.jpg",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "traps"
+            ],
+            "secondary": [
+                "glutes"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 484,
+        "language": "fr",
+        "slug": "souleve-de-terre-au-rack",
+        "name": "Soulevé de terre au rack",
+        "difficulty": "intermediate",
+        "description": "Soulevé de terre à réaliser sur une machine Smith ou un rack libre. La barre doit se trouver juste sous le niveau de la rotule. Soulevez en utilisant les fessiers et en poussant à travers les talons, puis revenez à la position de départ par un mouvement contrôlé de 2 secondes. Cet exercice sollicite principalement le bas du dos et les fessiers.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/161/Dead-lifts-2.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "glutes"
+            ],
+            "secondary": [
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 512,
+        "language": "fr",
+        "slug": "rowing-assis-prise-serree",
+        "name": "Rowing assis, prise serrée",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Contractez les muscles",
+            "Mouvement contrôlé",
+            "Mouvement lent",
+            "Gardez le haut du corps droit",
+            "Ne vous penchez pas en arrière",
+            "Tirez vers la poitrine"
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/512/b938437e-ff00-4679-9036-acb41bb28bbd.png",
+        "image_author": "wger.de",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 513,
+        "language": "fr",
+        "slug": "rowing-a-la-t-bar",
+        "name": "Rowing à la T-bar",
+        "difficulty": "beginner",
+        "description": "L'exécution de cet exercice est très similaire au rowing penché classique, sauf qu'ici la barre est fixée. Saisissez la barre avec une prise large (légèrement plus large que la largeur des épaules) et penchez-vous en avant. Le haut de votre corps n'est pas tout à fait parallèle au sol, mais forme un léger angle. La poitrine est sortie pendant tout l'exercice. Tirez maintenant la barre par un mouvement rapide vers votre nombril, pas plus haut. Redescendez lentement à la position initiale. Ne balancez pas votre corps et gardez vos bras près du corps.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/106/T-bar-row-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "back"
+            ],
+            "secondary": [
+                "shoulders",
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "shoulders",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 537,
+        "language": "fr",
+        "slug": "developpe-incline-halteres",
+        "name": "Développé incliné - haltères",
+        "difficulty": "beginner",
+        "description": "Le développé incliné avec haltères est un mélange du développé couché avec haltères et du développé épaules ; les deltoïdes antérieurs et la partie supérieure des pectoraux sont sollicités dans cet exercice.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/16/Incline-press-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": [
+                "shoulders",
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "dumbbells",
+            "bench"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 566,
+        "language": "fr",
+        "slug": "developpe-epaules-barre",
+        "name": "Développé épaules, barre",
+        "difficulty": "intermediate",
+        "description": "Asseyez-vous sur un banc, le dossier doit être presque vertical. Saisissez une barre avec une prise à largeur d'épaules et amenez-la à hauteur de poitrine. Poussez le poids vers le haut, mais ne tendez pas complètement les bras. Redescendez lentement et répétez.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/119/seated-barbell-shoulder-press-large-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 567,
+        "language": "fr",
+        "slug": "developpe-epaules-halteres",
+        "name": "Développé épaules, haltères",
+        "difficulty": "beginner",
+        "description": "Asseyez-vous sur un banc, le dossier doit être presque vertical. Prenez deux haltères et amenez-les à hauteur des épaules, les paumes et les coudes pointent vers l'avant pendant tout l'exercice. Poussez les poids vers le haut, au point le plus haut ils se rapprochent beaucoup mais sans se toucher. Redescendez lentement et répétez.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/123/dumbbell-shoulder-press-large-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 570,
+        "language": "fr",
+        "slug": "haussement-depaules",
+        "name": "Haussement d'épaules",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/570/68b4a33f-40f1-4dda-b56c-a2e20ed13903.jpg",
+        "image_author": "BFad07",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "traps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 571,
+        "language": "fr",
+        "slug": "shrugs-a-la-barre",
+        "name": "Shrugs à la barre",
+        "difficulty": "intermediate",
+        "description": "Prenez une barre et tenez-vous debout, le corps droit, les bras pendant librement devant vous. Depuis cette position, levez les épaules aussi haut que possible, mais sans plier les bras pendant le mouvement. Au point le plus haut, marquez une courte pause de 1 ou 2 secondes avant de redescendre lentement à la position initiale. Lorsque vous vous entraînez avec un poids plus lourd, veillez à toujours effectuer le mouvement complet !",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/150/Barbell-shrugs-1.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 572,
+        "language": "fr",
+        "slug": "shrugs-aux-halteres",
+        "name": "Shrugs aux haltères",
+        "difficulty": "beginner",
+        "description": "Tenez-vous debout, le corps droit, les mains pendant librement sur les côtés et tenant chacune un haltère. Depuis cette position, levez les épaules aussi haut que possible, mais sans plier les bras pendant le mouvement. Au point le plus haut, marquez une courte pause de 1 ou 2 secondes avant de redescendre lentement à la position initiale. Lorsque vous vous entraînez avec un poids plus lourd, veillez à toujours effectuer le mouvement complet !",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/151/Dumbbell-shrugs-2.png",
+        "image_author": "Everkinetic",
+        "image_license": "CC-BY-SA 3",
+        "muscles": {
+            "primary": [
+                "shoulders"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 622,
+        "language": "fr",
+        "slug": "extension-des-mollets-debout",
+        "name": "Extension des mollets debout",
+        "difficulty": "beginner",
+        "description": "Installez-vous sur la machine à mollets ; vous devez pouvoir abaisser complètement vos mollets. Tenez-vous bien droit, ne creusez pas le dos et ne pliez pas les jambes. Montez le plus haut possible. Marquez une courte pause de 1 à 2 secondes, puis redescendez lentement.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/622/9a429bd0-afd3-4ad0-8043-e9beec901c81.jpeg",
+        "image_author": "clafal",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "calves"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "ankles"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 630,
+        "language": "fr",
+        "slug": "souleve-de-terre-sumo",
+        "name": "Soulevé de terre sumo",
+        "difficulty": "intermediate",
+        "description": null,
+        "steps": [
+            "Commencez avec une barre chargée au sol. Approchez-vous de la barre de sorte qu'elle coupe le milieu de vos pieds. Les pieds doivent être très écartés, près des colliers de serrage. Penchez-vous au niveau des hanches pour saisir la barre. Les bras doivent se trouver directement sous les épaules, à l'intérieur des jambes, et vous pouvez utiliser une prise pronation, une prise mixte ou une prise crochet. Relâchez les épaules, ce qui a pour effet d'allonger vos bras.",
+            "Inspirez, puis abaissez vos hanches, le regard dirigé vers l'avant et la poitrine relevée. Poussez à travers le sol en écartant les pieds, le poids réparti sur la moitié arrière de vos pieds. Étendez les hanches et les genoux.",
+            "Lorsque la barre dépasse les genoux, penchez-vous en arrière et poussez les hanches vers la barre en rapprochant vos omoplates.",
+            "Ramenez le poids au sol en pliant les hanches et en contrôlant la charge pendant la descente."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/630/b0f0c7d8-5878-4d9e-b820-21acc013741d.webp",
+        "image_author": "magdy",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings",
+                "glutes",
+                "quadriceps"
+            ],
+            "secondary": [
+                "traps"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back",
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 659,
+        "language": "fr",
+        "slug": "extensions-des-triceps-a-la-poulie",
+        "name": "Extensions des triceps à la poulie",
+        "difficulty": "beginner",
+        "description": "Saisissez le câble, tenez-vous debout, les pieds écartés de la largeur des épaules, gardez le dos droit et penchez-vous légèrement vers l'avant. Poussez la barre vers le bas en veillant à ce que les coudes ne bougent pas pendant l'exercice. Tournez les mains vers l'extérieur tout à la fin, puis revenez à la position initiale sans pause.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/659/a60452f1-e2ea-43fe-baa6-c1a2208d060c.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "triceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 691,
+        "language": "fr",
+        "slug": "tirage-menton-a-la-smith-machine",
+        "name": "Tirage menton, à la Smith machine",
+        "difficulty": "beginner",
+        "description": "Les mouvements sont fondamentalement les mêmes qu'avec une barre EZ, mais vous utilisez la barre de la Smith machine : Tenez-vous bien droit, les pieds écartés de la largeur des épaules. Tenez la barre en prise pronation contre vos cuisses, les bras tendus. Soulevez la barre près du corps jusqu'à votre menton. Les coudes pointent vers l'extérieur de sorte qu'au point le plus haut ils forment un V. Marquez ici une courte pause avant de redescendre lentement et de répéter le mouvement.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/691/297d4ce1-7e9e-4adb-8f5c-7d54054be885.jpg",
+        "image_author": "anto.kreegyr",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "traps"
+            ],
+            "secondary": [
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "shoulders",
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 693,
+        "language": "fr",
+        "slug": "tirage-menton-barre-ez",
+        "name": "Tirage menton, barre EZ",
+        "difficulty": "intermediate",
+        "description": "Tenez-vous bien droit, les pieds écartés de la largeur des épaules. Tenez la barre EZ en prise pronation contre vos cuisses, les bras tendus. Soulevez la barre près du corps jusqu'à votre menton. Les coudes pointent vers l'extérieur de sorte qu'au point le plus haut ils forment un V. Marquez ici une courte pause avant de redescendre lentement et de répéter le mouvement.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/693/05c91bd2-7814-40b6-b2d1-51ae942b8321.png",
+        "image_author": "wger.de",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "traps"
+            ],
+            "secondary": [
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "barbell"
+        ],
+        "body_zones": [
+            "shoulders",
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 694,
+        "language": "fr",
+        "slug": "tirage-menton-avec-halteres",
+        "name": "Tirage menton avec haltères",
+        "difficulty": "beginner",
+        "description": "Tenez un haltère dans chaque main devant votre corps. Gardez vos paumes tournées vers votre corps. Levez vos mains tout droit jusqu'à ce qu'elles soient sous votre menton, puis baissez-les. Répétez l'exercice.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/694/119e6823-6960-4341-a9e1-aaf78d7fb57c.png",
+        "image_author": "cshep442",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "traps"
+            ],
+            "secondary": [
+                "biceps"
+            ]
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders",
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 805,
+        "language": "fr",
+        "slug": "extension-triceps-a-la-poulie",
+        "name": "Extension triceps à la poulie",
+        "difficulty": "beginner",
+        "description": "L'extension triceps à la corde à la poulie est un exercice populaire qui cible les triceps. Il est facile à apprendre et à exécuter, ce qui en fait un favori aussi bien des débutants que des pratiquants confirmés. Il se réalise généralement sur un nombre modéré à élevé de répétitions, par exemple 8 à 12 répétitions ou plus par série, dans le cadre d'un entraînement du haut du corps ou axé sur les bras.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/805/7a437824-e2cc-46e1-804a-674f0ea31d25.png",
+        "image_author": "cshep442",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "triceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 822,
+        "language": "fr",
+        "slug": "oiseau-a-la-poulie",
+        "name": "Oiseau à la poulie",
+        "difficulty": "beginner",
+        "description": "L'oiseau à la poulie, également appelé écarté inversé à la poulie, est un exercice de renforcement et de définition des deltoïdes. C'est l'un des meilleurs exercices d'isolation pour votre dos et votre deltoïde postérieur. Cet exercice cible vos deltoïdes postérieurs (arrière) tout en sollicitant un ensemble de muscles du haut du corps.",
+        "steps": [
+            "Réglez la charge et les poulies à la bonne hauteur. Vous devez pouvoir voir les poulies, car elles doivent se trouver au-dessus de votre tête.",
+            "De la main droite, saisissez la poulie de gauche, et de la main gauche, saisissez la poulie de droite, en les croisant devant vous. C'est ici que commence votre mouvement.",
+            "Amorcez le mouvement en écartant et rapprochant les bras, tout en gardant les bras tendus.",
+            "Marquez une brève pause à la fin du mouvement avant de ramener les poignées à leur position de départ."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/822/74affc0d-03b6-4f33-b5f4-a822a2615f68.png",
+        "image_author": "cshep442",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "traps"
+            ],
+            "secondary": [
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "cable_machine"
+        ],
+        "body_zones": [
+            "shoulders",
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 828,
+        "language": "fr",
+        "slug": "oiseau-sur-banc-incline",
+        "name": "Oiseau sur banc incliné",
+        "difficulty": "beginner",
+        "description": "L'oiseau à l'haltère sur banc incliné est un exercice du haut du corps qui cible les deltoïdes postérieurs (arrière de l'épaule), ainsi que les muscles posturaux du haut du dos. Comme il cible de si petits muscles, cet exercice se réalise généralement avec une charge légère et un nombre élevé de répétitions, par exemple 10 à 15 répétitions par série ou plus.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/828/2e959dab-f39b-4c7c-9063-eb43064ab5eb.png",
+        "image_author": "cshep442",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "traps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells",
+            "bench"
+        ],
+        "body_zones": [
+            "shoulders",
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 925,
+        "language": "fr",
+        "slug": "developpe-incline-a-la-smith-machine",
+        "name": "Développé incliné à la Smith machine",
+        "difficulty": "beginner",
+        "description": "Exécution Position de départ : Phase de descente (excentrique) : Phase de poussée (concentrique) : Verrouillez et répétez :",
+        "steps": [
+            "Déverrouillez la barre et tenez-la au-dessus du haut de votre poitrine, bras complètement tendus.",
+            "Gardez vos omoplates rétractées et plaquées contre le banc.",
+            "Abaissez lentement la barre jusqu'à juste en dessous de votre clavicule ou du haut de votre poitrine.",
+            "Gardez le contrôle, ne faites pas rebondir la barre.",
+            "Poussez la barre vers le haut en ligne droite jusqu'à l'extension complète des bras.",
+            "Concentrez-vous sur la contraction du haut de vos pectoraux en haut du mouvement.",
+            "Terminez vos répétitions, puis reposez la barre en toute sécurité sur les crochets."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/925/67dbb1c9-b378-46f9-adb6-1f55b3d3007a.png",
+        "image_author": "novadani",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "machines"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 957,
+        "language": "fr",
+        "slug": "elevation-bras-et-jambe-a-quatre-pattes",
+        "name": "Élévation bras et jambe à quatre pattes",
+        "difficulty": "beginner",
+        "description": "Dans cet exercice, les muscles du dos ainsi que les muscles de l'arrière de la jambe et de l'arrière du bras sont activés en levant simultanément le bras et la jambe opposés en position à quatre pattes. Il améliore aussi l'équilibre et la proprioception. Le mouvement s'effectue de façon symétrique.",
+        "steps": [
+            "Mettez-vous en position à quatre pattes.",
+            "Rentrez le ventre, puis levez votre jambe droite et votre bras gauche.",
+            "Vous devez garder le ventre rentré pendant 8 secondes.",
+            "Au bout de 8 secondes, abaissez lentement votre bras et votre jambe.",
+            "Puis relâchez vos muscles."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/957/0fd94587-6021-4763-856e-7227f5fcba2a.png",
+        "image_author": "utkb",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "glutes",
+                "traps"
+            ],
+            "secondary": [
+                "back"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "shoulders",
+            "hips",
+            "neck",
+            "upper_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 958,
+        "language": "fr",
+        "slug": "biceps-au-trx",
+        "name": "Biceps au TRX",
+        "difficulty": "beginner",
+        "description": "Saisissez les poignées des sangles TRX, inclinez le corps vers l'arrière, bras et jambes tendus, le corps aligné sur une seule ligne droite. (Il s'agit d'un exercice pour les bras, et non pour les abdominaux.)",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/958/947ac249-475d-44ed-bed3-8dc433374f59.png",
+        "image_author": "cynomops",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 960,
+        "language": "fr",
+        "slug": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "difficulty": "beginner",
+        "description": "Bien que le kettlebell swing soit un exercice pour tout le corps, il cible principalement les muscles de la chaîne postérieure (l'arrière du corps). Les principaux muscles sollicités sont les fessiers, les ischio-jambiers, les érecteurs du rachis et les muscles du haut du dos.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/960/da4d0560-da89-4bb5-b91f-746458fb04ad.png",
+        "image_author": "clafal",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "glutes"
+            ],
+            "secondary": [
+                "quadriceps",
+                "abs",
+                "traps"
+            ]
+        },
+        "equipment": [
+            "kettlebell"
+        ],
+        "body_zones": [
+            "shoulders",
+            "hips"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 975,
+        "language": "fr",
+        "slug": "curls-a-une-main-a-la-kettlebell",
+        "name": "Curls à une main à la kettlebell",
+        "difficulty": "beginner",
+        "description": "Debout, la kettlebell dans une main et le coude fléchi, partez d'une position complètement tendue jusqu'à ce que la main atteigne la hauteur de l'épaule. Pour exécuter le mouvement correctement, essayez de ne pas pousser avec le dos ni avec le corps.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/975/41d9267a-99bc-4e94-b1c4-0e39fe7a968f.png",
+        "image_author": "clafal",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "kettlebell"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 977,
+        "language": "fr",
+        "slug": "box-squat",
+        "name": "Box squat",
+        "difficulty": "beginner",
+        "description": "Amélioration de la coordination, de l'équilibre et de l'endurance, tonification des muscles des jambes et des fessiers, et augmentation globale de la densité osseuse réduisant le risque d'ostéoporose.",
+        "steps": [
+            "Installez la box : Placez la box derrière vous, à environ un mètre d'un rack à squat si vous utilisez une barre. Choisissez une hauteur qui vous permette de descendre en squat et d'effleurer doucement la box avec les fessiers, le dos droit.",
+            "Adoptez une bonne posture : Tenez-vous debout, les pieds écartés à la largeur des épaules, les pointes de pieds légèrement vers l'extérieur. Engagez la sangle abdominale et gardez le dos neutre. Si vous utilisez une barre, placez-la à hauteur d'épaule.",
+            "Descendez : Asseyez-vous vers l'arrière comme pour vous installer sur une chaise, en fléchissant les genoux et en abaissant les hanches vers la box. Gardez la sangle abdominale gainée et le dos droit tout au long du mouvement.",
+            "Descente contrôlée : Descendez de manière contrôlée jusqu'à ce que les fessiers touchent doucement la box. Ne vous laissez pas tomber.",
+            "Pause et poussée : Marquez brièvement une pause en position basse, le dos droit et la sangle abdominale gainée. Poussez ensuite à travers les talons pour vous propulser de nouveau à la position de départ."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/977/3124c091-6395-4377-96c5-56048b627ceb.png",
+        "image_author": "clafal",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes",
+                "quadriceps",
+                "calves"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips",
+            "knees",
+            "ankles"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 981,
+        "language": "fr",
+        "slug": "marches",
+        "name": "Marches",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Tenez-vous debout face à une chaise",
+            "Montez sur la chaise",
+            "Descendez de la chaise",
+            "Répétez"
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/981/f9377a7e-eb58-4cca-b805-2d36863aeb03.png",
+        "image_author": "wger.de",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes",
+                "quadriceps"
+            ],
+            "secondary": [
+                "hamstrings",
+                "calves"
+            ]
+        },
+        "equipment": [
+            "bench"
+        ],
+        "body_zones": [
+            "hips",
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 984,
+        "language": "fr",
+        "slug": "fentes",
+        "name": "Fentes",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Tenez-vous debout, le dos droit",
+            "Faites un grand pas en avant avec votre jambe gauche",
+            "Descendez votre bassin jusqu'à ce que votre genou droit touche presque le sol.",
+            "Remontez votre bassin",
+            "Revenez à la position debout en faisant un pas en arrière",
+            "Répétez l'opération en changeant de jambe à chaque fois"
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/984/5c7ffe68-e7b2-47f3-a22a-f9cc28640432.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes",
+                "quadriceps"
+            ],
+            "secondary": [
+                "hamstrings"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips",
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 988,
+        "language": "fr",
+        "slug": "squats-bulgares-gauches",
+        "name": "Squats bulgares gauches",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Tenez-vous droit devant une chaise et faites un grand pas. Placez la partie supérieure de l'un de vos pieds sur la chaise",
+            "Pliez le genou avant, en équilibre avec les bras jusqu'à ce que le genou arrière touche presque le sol",
+            "Revenez à la position de départ et répétez."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/988/6283b258-a4d7-4833-84f7-a38987022d3d.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes",
+                "quadriceps"
+            ],
+            "secondary": [
+                "hamstrings"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips",
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 990,
+        "language": "fr",
+        "slug": "extensions-de-la-hanche",
+        "name": "Extensions de la hanche",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": [
+            "Mettez-vous à quatre pattes",
+            "Poussez un pied en arrière jusqu'à ce qu'il soit complètement étendu, en vous concentrant sur les muscles fessiers",
+            "Restez une seconde, puis revenez à la position initiale",
+            "Répétez, en alternant les pieds"
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/990/de20457c-914a-45c9-8cf9-0ad9739759a1.png",
+        "image_author": "wger.de",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes"
+            ],
+            "secondary": [
+                "hamstrings"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 999,
+        "language": "fr",
+        "slug": "fentes-arriere",
+        "name": "Fentes arrière",
+        "difficulty": "beginner",
+        "description": "Position de départ : Tenez-vous droit, les pieds écartés à la largeur des hanches. Étapes :",
+        "steps": [
+            "Faites un pas en arrière avec une jambe afin qu'elle puisse se fléchir confortablement à un angle de 90 degrés.",
+            "Fléchissez lentement les deux genoux pour former des angles de 90 degrés.",
+            "Revenez à la position de départ.",
+            "Répétez en alternant les jambes."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/999/d0931eb3-8db0-4049-bb08-aa4036072056.jfif",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "glutes",
+                "quadriceps"
+            ],
+            "secondary": [
+                "hamstrings"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "hips",
+            "knees"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1000,
+        "language": "fr",
+        "slug": "dips-au-sol",
+        "name": "Dips au sol",
+        "difficulty": "beginner",
+        "description": "Position de départ : Asseyez-vous, les bras derrière vous pour soutenir le dos. Vos doigts doivent pointer vers l'avant. Vos genoux doivent être fléchis, les pieds joints. Étapes : Notes : La difficulté de l'exercice dépend de la hauteur à laquelle vous montez les hanches.",
+        "steps": [
+            "Soulevez les hanches du sol en tendant les bras.",
+            "Fléchissez les coudes en abaissant les hanches.",
+            "Tendez les bras pour revenir à la position précédente.",
+            "Répétez les étapes 2 et 3."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1000/553266a8-a972-48c5-a014-b12afac66f65.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "triceps"
+            ],
+            "secondary": [
+                "shoulders",
+                "chest"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1003,
+        "language": "fr",
+        "slug": "halteres-de-kettlebell",
+        "name": "Haltères de kettlebell",
+        "difficulty": "beginner",
+        "description": null,
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1003/772d6e47-3865-4944-9255-7435d0b06782.png",
+        "image_author": "wger.de",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings",
+                "glutes"
+            ],
+            "secondary": [
+                "quadriceps",
+                "traps"
+            ]
+        },
+        "equipment": [
+            "kettlebell"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1012,
+        "language": "fr",
+        "slug": "curls-biceps-alternes",
+        "name": "Curls biceps alternés",
+        "difficulty": "beginner",
+        "description": "Position de départ : Commencez debout, un haltère dans chaque main, le dos droit et les pieds écartés à la largeur des hanches. Vos bras doivent être détendus et pointer vers le bas. Vos genoux doivent être légèrement fléchis, les abdominaux contractés et les épaules basses. Étapes :",
+        "steps": [
+            "Fléchissez un bras au niveau du coude en ramenant l'haltère vers l'épaule. Le haut de votre bras doit rester immobile pendant ce mouvement.",
+            "Abaissez l'haltère jusqu'à ce que le bras retrouve sa position détendue de départ.",
+            "Répétez en changeant de bras."
+        ],
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1012/8270fdb8-28f1-4eff-b410-af8642085b3f.png",
+        "image_author": "Franpol",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "biceps"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "elbows"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1080,
+        "language": "fr",
+        "slug": "pompes-hindoues",
+        "name": "Pompes hindoues",
+        "difficulty": "beginner",
+        "description": "Exercice destiné à renforcer les épaules et les pectoraux. Son nom vient du fait qu'il débute dans la posture de yoga « chien tête en bas », passe à la posture du « cobra » mais sans poser les jambes ni le buste au sol, pour finir enfin par une pompe classique. L'exercice peut aussi être exécuté en sens inverse (retour à la position de départ). Comme variante, après avoir réalisé la pompe, on peut lever les hanches pour revenir à la posture du chien tête en bas.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1080/c4bf7ba1-6058-4d14-928f-7187885d5d57.webp",
+        "image_author": "Imobard",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "chest"
+            ],
+            "secondary": [
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1084,
+        "language": "fr",
+        "slug": "developpe-au-sol-avec-halteres",
+        "name": "Développé au sol avec haltères",
+        "difficulty": "beginner",
+        "description": "Prenez vos haltères et allongez-vous à plat sur le dos, les genoux fléchis et les pieds bien à plat au sol (utilisez un banc si vous en avez un). Poussez les poids vers le haut en verrouillant les coudes (A). Abaissez-les lentement jusqu'à ce que le haut de vos bras repose au sol (B), près du corps. Marquez une pause ici avant de pousser à nouveau vers le haut de manière explosive. Contractez fortement les pectoraux et répétez.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1084/91dd5a95-1c45-46f2-a074-de41b6ad599b.jpg",
+        "image_author": "admin",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "chest"
+            ],
+            "secondary": [
+                "shoulders",
+                "biceps",
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "shoulders"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1086,
+        "language": "fr",
+        "slug": "pompes-prise-serree",
+        "name": "Pompes prise serrée",
+        "difficulty": "beginner",
+        "description": "Placez-vous dans une position de planche solide, en rapprochant les mains jusqu'à ce qu'elles se touchent presque (image 1). Pliez les coudes pour amener lentement votre poitrine vers le sol (image 2). Gardez les coudes près du corps tout en poussant de manière explosive pour remonter. Répétez. Veillez à prendre votre temps à la descente de chaque répétition, en gardant une exécution irréprochable.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1086/b2ee8d9b-0480-4992-8494-c223b37c2696.jpg",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "biceps",
+                "back",
+                "chest",
+                "traps"
+            ],
+            "secondary": [
+                "shoulders",
+                "triceps"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "elbows",
+            "shoulders",
+            "upper_back",
+            "neck"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1087,
+        "language": "fr",
+        "slug": "epaules-jetes-en-puissance-avec-halteres-depuis-la-suspension",
+        "name": "Épaulés-jetés en puissance avec haltères depuis la suspension",
+        "difficulty": "beginner",
+        "description": "Debout, tenez-vous bien droit avec vos haltères, en les maintenant le long du corps. Effectuez une charnière au niveau des hanches pour les abaisser jusqu'aux genoux (image 1). Redressez-vous avec un léger saut, en utilisant l'élan pour tirer les haltères jusqu'à vos épaules (image 2). Tenez-vous bien droit, puis redescendez les haltères le long du corps de façon contrôlée et répétez. Gardez le mouvement rapide et explosif ; si votre fréquence cardiaque ne grimpe pas en flèche, c'est que vous les exécutez mal.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1087/d85f4e02-b20c-457c-bdfb-0b00e2d14150.jpg",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings",
+                "glutes"
+            ],
+            "secondary": [
+                "calves",
+                "quadriceps",
+                "traps"
+            ]
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1088,
+        "language": "fr",
+        "slug": "souleve-de-terre-sumo-avec-haltere",
+        "name": "Soulevé de terre sumo avec haltère",
+        "difficulty": "beginner",
+        "description": "Abaissez votre haltère au sol entre vos jambes. Adoptez une position large et, le dos droit, accroupissez-vous. L'haltère posé à la verticale, saisissez-le par le haut de la « tête » (image 1). En gardant la poitrine relevée et la sangle abdominale gainée, repoussez le sol pour vous redresser jusqu'à la position debout (image 2). Répétez. Si vous atteignez facilement 20 à 30 répétitions, utilisez deux haltères.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1088/9f66b288-ce8f-4154-ba80-78fee267263c.jpg",
+        "image_author": "philip",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "hamstrings",
+                "glutes"
+            ],
+            "secondary": [
+                "quadriceps",
+                "traps"
+            ]
+        },
+        "equipment": [
+            "dumbbells"
+        ],
+        "body_zones": [
+            "hips",
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1089,
+        "language": "fr",
+        "slug": "rotation-avec-ballon-medicinal",
+        "name": "Rotation avec ballon médicinal",
+        "difficulty": "beginner",
+        "description": "En position assise, le buste pivote d'un côté à l'autre sans forcer, en s'approchant des genoux et en faisant toucher le sol au ballon de temps en temps.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1089/49f51716-535d-41dd-aeb5-cff5bb906bc1.jpeg",
+        "image_author": "clafal",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "abs"
+            ],
+            "secondary": []
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "lower_back"
+        ]
+    },
+    {
+        "source": "wger",
+        "source_id": 1091,
+        "language": "fr",
+        "slug": "touchers-depaules-en-planche",
+        "name": "Touchers d'épaules en planche",
+        "difficulty": "beginner",
+        "description": "Dans la position correcte de la planche, placez vos pieds légèrement plus écartés que la largeur des épaules. Levez alternativement une main pour toucher l'épaule opposée.",
+        "steps": null,
+        "tips": null,
+        "common_mistakes": null,
+        "image_url": "https://wger.de/media/exercise-images/1091/50c8912d-54ef-46c9-99d1-633b6196aa1e.jpg",
+        "image_author": "clafal",
+        "image_license": "CC-BY-SA 4",
+        "muscles": {
+            "primary": [
+                "shoulders",
+                "glutes",
+                "abs"
+            ],
+            "secondary": [
+                "back"
+            ]
+        },
+        "equipment": [
+            "bodyweight"
+        ],
+        "body_zones": [
+            "shoulders",
+            "hips",
+            "lower_back"
+        ]
+    }
+]
