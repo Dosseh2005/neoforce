@@ -12,7 +12,7 @@ class TokenTest extends TestCase
 
     public function test_sans_jeton_l_acces_est_refuse(): void
     {
-        $response = $this->getJson('/api/user');
+        $response = $this->getJson('/api/v1/me');
 
         $response->assertStatus(401);
     }
@@ -22,9 +22,9 @@ class TokenTest extends TestCase
         $user = User::factory()->create();
         $jeton = $user->createToken('mobile')->plainTextToken;
 
-        $response = $this->withToken($jeton)->getJson('/api/user');
+        $response = $this->withToken($jeton)->getJson('/api/v1/me');
 
         $response->assertStatus(200);
-        $response->assertJson(['email' => $user->email]);
+        $response->assertJsonPath('data.email', $user->email);
     }
 }
