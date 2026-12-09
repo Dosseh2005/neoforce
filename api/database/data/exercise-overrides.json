@@ -1,0 +1,451 @@
+{
+    "73": {
+        "difficulty": "intermediate",
+        "description": "L'exercice de référence pour développer les pectoraux, avec l'aide des triceps et de l'avant des épaules.",
+        "steps": [
+            "Allongez-vous sur le banc, les yeux sous la barre, les pieds bien à plat au sol.",
+            "Saisissez la barre un peu plus large que les épaules, serrez les omoplates et décollez la barre du support.",
+            "Descendez la barre lentement jusqu'au bas des pectoraux, coudes à environ 45° du corps.",
+            "Poussez la barre vers le haut jusqu'à tendre les bras, sans verrouiller brutalement les coudes."
+        ],
+        "tips": [
+            "Gardez les omoplates serrées et les fesses sur le banc pendant toute la série.",
+            "Inspirez en descendant, soufflez en poussant.",
+            "Au-delà de charges lourdes, travaillez avec une personne qui vous assure."
+        ],
+        "common_mistakes": [
+            "Faire rebondir la barre sur la poitrine.",
+            "Écarter les coudes à 90°, ce qui fatigue les épaules.",
+            "Décoller les fesses du banc pour pousser plus lourd."
+        ],
+        "body_zones": ["shoulders", "elbows", "wrists"]
+    },
+    "75": {
+        "difficulty": "beginner",
+        "description": "Variante du développé couché avec des haltères : plus d'amplitude et chaque bras travaille de façon indépendante.",
+        "steps": [
+            "Asseyez-vous au bout du banc, un haltère sur chaque cuisse, puis allongez-vous en les ramenant au-dessus de la poitrine.",
+            "Bras tendus, paumes tournées vers les pieds, serrez les omoplates.",
+            "Descendez les haltères sur les côtés de la poitrine, coudes légèrement sous les épaules.",
+            "Poussez les haltères vers le haut en les rapprochant légèrement."
+        ],
+        "tips": [
+            "Commencez plus léger qu'à la barre : l'équilibre demande un temps d'adaptation.",
+            "Contrôlez la descente sur 2 à 3 secondes."
+        ],
+        "common_mistakes": [
+            "Descendre trop bas et forcer sur l'avant des épaules.",
+            "Laisser tomber les haltères sur les côtés en fin de série au lieu de les reposer sur les cuisses."
+        ],
+        "body_zones": ["shoulders", "elbows"]
+    },
+    "537": {
+        "difficulty": "beginner",
+        "description": "Développé sur banc incliné qui cible le haut des pectoraux.",
+        "steps": [
+            "Réglez le banc à environ 30°, asseyez-vous avec un haltère dans chaque main.",
+            "Allongez-vous et placez les haltères au-dessus du haut de la poitrine, bras tendus.",
+            "Descendez les haltères de chaque côté du haut des pectoraux.",
+            "Poussez vers le haut jusqu'à tendre les bras."
+        ],
+        "tips": [
+            "Un angle de 30° suffit : au-delà, ce sont surtout les épaules qui travaillent."
+        ],
+        "common_mistakes": [
+            "Incliner le banc trop fort.",
+            "Cambrer fortement le bas du dos."
+        ],
+        "body_zones": ["shoulders", "elbows"]
+    },
+    "194": {
+        "difficulty": "intermediate",
+        "description": "Exercice au poids du corps très complet pour les pectoraux et les triceps.",
+        "steps": [
+            "Saisissez les barres parallèles et soulevez-vous, bras tendus, le corps légèrement penché en avant.",
+            "Pliez les coudes pour descendre jusqu'à ce que les bras soient à peu près parallèles au sol.",
+            "Poussez pour remonter jusqu'à tendre les bras."
+        ],
+        "tips": [
+            "Plus vous penchez le buste en avant, plus les pectoraux travaillent ; buste droit, ce sont les triceps.",
+            "Si c'est trop difficile, commencez avec un élastique sous les genoux."
+        ],
+        "common_mistakes": [
+            "Descendre trop bas, ce qui met les épaules en danger.",
+            "Hausser les épaules vers les oreilles."
+        ],
+        "body_zones": ["shoulders", "elbows", "wrists"]
+    },
+    "475": {
+        "difficulty": "intermediate",
+        "description": "Le meilleur exercice au poids du corps pour élargir le dos.",
+        "steps": [
+            "Suspendez-vous à la barre, mains en pronation (paumes vers l'avant), un peu plus larges que les épaules.",
+            "Abaissez les épaules et serrez les omoplates avant de tirer.",
+            "Tirez jusqu'à ce que le menton passe au-dessus de la barre.",
+            "Redescendez lentement jusqu'à tendre complètement les bras."
+        ],
+        "tips": [
+            "Pensez à « tirer les coudes vers les hanches » plutôt qu'à tirer avec les mains.",
+            "Débutant : commencez par des tractions avec élastique ou en négatif (seulement la descente)."
+        ],
+        "common_mistakes": [
+            "Se balancer pour s'aider de l'élan.",
+            "Ne pas redescendre complètement."
+        ],
+        "body_zones": ["shoulders", "elbows"]
+    },
+    "152": {
+        "difficulty": "intermediate",
+        "description": "Traction mains en supination (paumes vers soi) : un peu plus facile, et les biceps travaillent davantage.",
+        "steps": [
+            "Suspendez-vous à la barre, paumes tournées vers vous, mains écartées de la largeur des épaules.",
+            "Tirez en ramenant les coudes vers le bas jusqu'à passer le menton au-dessus de la barre.",
+            "Redescendez lentement, bras tendus."
+        ],
+        "tips": [
+            "Gardez la poitrine sortie pendant la montée."
+        ],
+        "common_mistakes": [
+            "Remonter seulement à moitié.",
+            "Battre des jambes pour monter."
+        ],
+        "body_zones": ["shoulders", "elbows"]
+    },
+    "83": {
+        "difficulty": "intermediate",
+        "description": "Exercice de base pour l'épaisseur du dos, avec une barre.",
+        "steps": [
+            "Debout, pieds largeur de hanches, saisissez la barre en pronation, un peu plus large que les épaules.",
+            "Pliez légèrement les genoux et penchez le buste en avant, dos plat, jusqu'à environ 45°.",
+            "Tirez la barre vers le nombril en serrant les omoplates.",
+            "Redescendez lentement, bras tendus."
+        ],
+        "tips": [
+            "Le dos doit rester plat du début à la fin : gainez les abdominaux.",
+            "Gardez la tête dans le prolongement du dos."
+        ],
+        "common_mistakes": [
+            "Arrondir le dos, surtout en fin de série.",
+            "Se redresser pour tirer avec l'élan."
+        ],
+        "body_zones": ["lower_back", "upper_back", "shoulders"]
+    },
+    "81": {
+        "difficulty": "beginner",
+        "description": "Rowing unilatéral avec appui sur un banc : le dos est protégé et chaque côté travaille séparément.",
+        "steps": [
+            "Posez un genou et une main sur le banc, l'autre pied au sol, dos plat.",
+            "Prenez l'haltère avec la main libre, bras tendu vers le sol.",
+            "Tirez l'haltère vers la hanche en gardant le coude près du corps.",
+            "Redescendez lentement et changez de côté à la fin de la série."
+        ],
+        "tips": [
+            "Imaginez que vous démarrez une tondeuse : c'est le coude qui guide le mouvement."
+        ],
+        "common_mistakes": [
+            "Tourner le buste pour lever plus lourd.",
+            "Tirer vers l'épaule au lieu de la hanche."
+        ],
+        "body_zones": ["upper_back", "shoulders"]
+    },
+    "184": {
+        "difficulty": "intermediate",
+        "description": "Mouvement de base qui fait travailler tout l'arrière du corps : dos, fessiers et ischio-jambiers.",
+        "steps": [
+            "Placez les pieds largeur de hanches, la barre au-dessus du milieu des pieds.",
+            "Pliez les hanches et les genoux pour saisir la barre, dos plat, poitrine sortie.",
+            "Poussez dans le sol pour vous redresser en gardant la barre collée aux jambes.",
+            "En haut, serrez les fessiers, puis redescendez la barre en reculant d'abord les hanches."
+        ],
+        "tips": [
+            "Apprenez le mouvement avec une barre légère avant de charger.",
+            "Gainez fortement le ventre avant chaque répétition."
+        ],
+        "common_mistakes": [
+            "Arrondir le bas du dos : c'est la principale cause de blessure.",
+            "Éloigner la barre des jambes.",
+            "Se pencher en arrière en fin de mouvement."
+        ],
+        "body_zones": ["lower_back", "hips", "knees"]
+    },
+    "203": {
+        "difficulty": "beginner",
+        "description": "Squat en tenant un haltère contre la poitrine : idéal pour apprendre le squat en toute sécurité.",
+        "steps": [
+            "Tenez un haltère verticalement contre la poitrine, pieds un peu plus larges que les hanches.",
+            "Descendez en poussant les hanches en arrière et en pliant les genoux, poitrine haute.",
+            "Descendez au moins jusqu'à ce que les cuisses soient parallèles au sol.",
+            "Poussez dans les talons pour remonter."
+        ],
+        "tips": [
+            "Les genoux suivent la direction des pointes de pied.",
+            "Gardez les talons au sol pendant tout le mouvement."
+        ],
+        "common_mistakes": [
+            "Laisser les genoux rentrer vers l'intérieur.",
+            "Décoller les talons.",
+            "Pencher le buste trop en avant."
+        ],
+        "body_zones": ["knees", "hips"]
+    },
+    "984": {
+        "difficulty": "beginner",
+        "description": "Exercice des jambes qui travaille les quadriceps, les fessiers et l'équilibre.",
+        "steps": [
+            "Debout, pieds largeur de hanches, faites un grand pas en avant.",
+            "Descendez jusqu'à ce que le genou arrière frôle le sol, les deux genoux pliés à environ 90°.",
+            "Poussez sur le pied avant pour revenir à la position de départ.",
+            "Alternez les jambes."
+        ],
+        "tips": [
+            "Gardez le buste droit et le regard devant vous.",
+            "Ajoutez des haltères quand le mouvement est maîtrisé."
+        ],
+        "common_mistakes": [
+            "Faire un pas trop court : le genou avant dépasse alors largement les orteils.",
+            "Laisser le genou avant rentrer vers l'intérieur."
+        ],
+        "body_zones": ["knees", "hips"]
+    },
+    "988": {
+        "difficulty": "intermediate",
+        "description": "Squat sur une jambe, le pied arrière posé sur un banc : très efficace pour les cuisses et les fessiers.",
+        "steps": [
+            "Dos à un banc, posez le dessus du pied arrière dessus et avancez l'autre pied d'un grand pas.",
+            "Descendez en pliant la jambe avant jusqu'à ce que la cuisse soit parallèle au sol.",
+            "Poussez sur le talon avant pour remonter.",
+            "Faites toutes les répétitions puis changez de jambe."
+        ],
+        "tips": [
+            "Penchez légèrement le buste en avant pour faire travailler davantage les fessiers."
+        ],
+        "common_mistakes": [
+            "Placer le pied avant trop près du banc.",
+            "Pousser avec la jambe arrière."
+        ],
+        "body_zones": ["knees", "hips"]
+    },
+    "265": {
+        "difficulty": "beginner",
+        "description": "Exercice simple au sol pour réveiller et renforcer les fessiers.",
+        "steps": [
+            "Allongez-vous sur le dos, genoux pliés, pieds à plat au sol largeur de hanches.",
+            "Poussez dans les talons pour soulever les hanches jusqu'à aligner genoux, hanches et épaules.",
+            "Serrez fort les fessiers une seconde en haut.",
+            "Redescendez lentement."
+        ],
+        "tips": [
+            "Pour plus de difficulté, faites-le sur une seule jambe."
+        ],
+        "common_mistakes": [
+            "Cambrer le bas du dos au lieu de serrer les fessiers.",
+            "Pousser sur la pointe des pieds."
+        ],
+        "body_zones": ["hips"]
+    },
+    "294": {
+        "difficulty": "intermediate",
+        "description": "Le haut du dos appuyé sur un banc et une barre sur les hanches : l'exercice le plus efficace pour les fessiers.",
+        "steps": [
+            "Asseyez-vous au sol, le haut du dos contre un banc, la barre (avec une protection) sur les hanches.",
+            "Pieds à plat, largeur de hanches, genoux pliés.",
+            "Poussez dans les talons pour monter les hanches jusqu'à ce que le buste soit parallèle au sol.",
+            "Serrez les fessiers en haut puis redescendez sous contrôle."
+        ],
+        "tips": [
+            "Rentrez légèrement le menton et regardez devant vous, pas le plafond.",
+            "Utilisez une mousse sur la barre pour protéger les hanches."
+        ],
+        "common_mistakes": [
+            "Cambrer le dos en haut du mouvement.",
+            "Placer les pieds trop loin : ce sont alors les ischio-jambiers qui travaillent."
+        ],
+        "body_zones": ["hips", "lower_back"]
+    },
+    "566": {
+        "difficulty": "intermediate",
+        "description": "Développé au-dessus de la tête avec une barre, pour des épaules fortes.",
+        "steps": [
+            "Debout, la barre posée sur le haut de la poitrine, mains un peu plus larges que les épaules.",
+            "Gainez les abdominaux et serrez les fessiers.",
+            "Poussez la barre au-dessus de la tête en passant la tête légèrement en arrière, puis en avant une fois la barre passée.",
+            "Redescendez la barre sur le haut de la poitrine sous contrôle."
+        ],
+        "tips": [
+            "En haut, la barre doit se trouver au-dessus du milieu des pieds."
+        ],
+        "common_mistakes": [
+            "Cambrer fortement le bas du dos pour pousser.",
+            "Pousser la barre devant le visage au lieu de la monter verticalement."
+        ],
+        "body_zones": ["shoulders", "elbows", "lower_back"]
+    },
+    "567": {
+        "difficulty": "beginner",
+        "description": "Développé des épaules avec des haltères, assis ou debout.",
+        "steps": [
+            "Assis sur un banc avec dossier, haltères à hauteur des épaules, paumes vers l'avant.",
+            "Poussez les haltères au-dessus de la tête jusqu'à tendre les bras.",
+            "Redescendez lentement jusqu'à hauteur des oreilles."
+        ],
+        "tips": [
+            "Le dossier du banc protège le bas du dos."
+        ],
+        "common_mistakes": [
+            "Cogner les haltères en haut.",
+            "Descendre trop bas en écartant les coudes vers l'arrière."
+        ],
+        "body_zones": ["shoulders", "elbows"]
+    },
+    "348": {
+        "difficulty": "beginner",
+        "description": "Élévations sur les côtés pour élargir les épaules.",
+        "steps": [
+            "Debout, un haltère léger dans chaque main le long du corps.",
+            "Coudes légèrement fléchis, montez les bras sur les côtés jusqu'à hauteur des épaules.",
+            "Redescendez lentement."
+        ],
+        "tips": [
+            "Utilisez des charges légères : c'est un petit muscle.",
+            "Imaginez que vous versez une carafe d'eau en haut du mouvement."
+        ],
+        "common_mistakes": [
+            "Utiliser l'élan du corps pour monter.",
+            "Monter les mains plus haut que les épaules.",
+            "Hausser les épaules vers les oreilles."
+        ],
+        "body_zones": ["shoulders"]
+    },
+    "92": {
+        "difficulty": "beginner",
+        "description": "Exercice classique pour les biceps.",
+        "steps": [
+            "Debout, un haltère dans chaque main, bras tendus, paumes vers l'avant.",
+            "Pliez les coudes pour monter les haltères vers les épaules, coudes collés au corps.",
+            "Serrez les biceps en haut puis redescendez lentement."
+        ],
+        "tips": [
+            "La descente compte autant que la montée : contrôlez-la."
+        ],
+        "common_mistakes": [
+            "Balancer le buste pour monter la charge.",
+            "Avancer les coudes en montant."
+        ],
+        "body_zones": ["elbows", "wrists"]
+    },
+    "272": {
+        "difficulty": "beginner",
+        "description": "Curl prise neutre (comme un marteau) qui renforce les biceps et les avant-bras.",
+        "steps": [
+            "Debout, un haltère dans chaque main, paumes face au corps.",
+            "Montez les haltères en gardant les paumes face à face et les coudes collés au corps.",
+            "Redescendez lentement."
+        ],
+        "tips": [
+            "Prise plus confortable que le curl classique pour les poignets sensibles."
+        ],
+        "common_mistakes": [
+            "Utiliser l'élan des épaules.",
+            "Tourner les poignets pendant le mouvement."
+        ],
+        "body_zones": ["elbows"]
+    },
+    "659": {
+        "difficulty": "beginner",
+        "description": "Extension à la poulie haute pour isoler les triceps.",
+        "steps": [
+            "Face à la poulie haute, saisissez la barre ou la corde, coudes collés au corps.",
+            "Poussez vers le bas jusqu'à tendre complètement les bras.",
+            "Remontez lentement jusqu'à ce que les avant-bras soient parallèles au sol."
+        ],
+        "tips": [
+            "Seuls les avant-bras bougent : les coudes restent fixes."
+        ],
+        "common_mistakes": [
+            "Décoller les coudes du corps.",
+            "Se pencher sur la charge pour pousser avec le poids du corps."
+        ],
+        "body_zones": ["elbows"]
+    },
+    "458": {
+        "difficulty": "beginner",
+        "description": "Gainage statique sur les avant-bras qui renforce toute la sangle abdominale.",
+        "steps": [
+            "Posez les avant-bras au sol, coudes sous les épaules.",
+            "Tendez les jambes en appui sur la pointe des pieds.",
+            "Alignez la tête, le dos et les jambes et gardez la position."
+        ],
+        "tips": [
+            "Commencez par 3 séries de 20 à 30 secondes.",
+            "Serrez les fessiers et rentrez légèrement le ventre."
+        ],
+        "common_mistakes": [
+            "Laisser les hanches s'affaisser.",
+            "Monter les fesses trop haut.",
+            "Bloquer la respiration."
+        ],
+        "body_zones": ["lower_back", "shoulders"]
+    },
+    "371": {
+        "difficulty": "beginner",
+        "description": "Exercice guidé à la machine pour les cuisses et les fessiers, plus sûr qu'un squat lourd pour débuter.",
+        "steps": [
+            "Asseyez-vous dans la machine, le dos bien plaqué contre le dossier.",
+            "Placez les pieds sur la plateforme, largeur d'épaules.",
+            "Déverrouillez la sécurité et descendez la plateforme jusqu'à ce que les genoux forment un angle d'environ 90°.",
+            "Poussez pour remonter sans verrouiller complètement les genoux."
+        ],
+        "tips": [
+            "Pieds hauts sur la plateforme : plus de fessiers ; pieds bas : plus de quadriceps."
+        ],
+        "common_mistakes": [
+            "Décoller le bas du dos du dossier en descendant trop bas.",
+            "Verrouiller brutalement les genoux en haut."
+        ],
+        "body_zones": ["knees", "hips"]
+    },
+    "622": {
+        "difficulty": "beginner",
+        "description": "Montées sur la pointe des pieds pour renforcer les mollets.",
+        "steps": [
+            "Debout, la pointe des pieds sur une marche, les talons dans le vide.",
+            "Montez le plus haut possible sur la pointe des pieds.",
+            "Redescendez lentement jusqu'à sentir l'étirement des mollets."
+        ],
+        "tips": [
+            "Tenez-vous à un mur pour garder l'équilibre."
+        ],
+        "common_mistakes": [
+            "Faire des rebonds rapides au lieu de mouvements contrôlés."
+        ],
+        "body_zones": ["ankles"]
+    },
+    "960": {
+        "difficulty": "intermediate",
+        "description": "Mouvement explosif des hanches qui travaille les fessiers, les ischio-jambiers et le cardio.",
+        "steps": [
+            "Pieds un peu plus larges que les hanches, la kettlebell au sol devant vous.",
+            "Penchez-vous en reculant les hanches, dos plat, et saisissez la kettlebell à deux mains.",
+            "Faites-la passer entre les jambes, puis poussez les hanches en avant pour la projeter jusqu'à hauteur de poitrine.",
+            "Laissez-la redescendre en reculant les hanches et enchaînez."
+        ],
+        "tips": [
+            "La force vient des hanches, pas des bras : les bras ne font que tenir la kettlebell."
+        ],
+        "common_mistakes": [
+            "Lever la kettlebell avec les épaules.",
+            "Arrondir le dos en bas du mouvement.",
+            "Plier les genoux comme dans un squat."
+        ],
+        "body_zones": ["lower_back", "hips", "shoulders"]
+    },
+    "456": {
+        "difficulty": "advanced"
+    },
+    "282": {
+        "difficulty": "advanced"
+    },
+    "454": {
+        "difficulty": "intermediate"
+    }
+}

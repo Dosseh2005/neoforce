@@ -13,16 +13,21 @@ class ExerciseSeeder extends Seeder
 {
     public const FILE = 'data/exercises.json';
 
+    public const OVERRIDES = 'data/exercise-overrides.json';
+
     public function run(): void
     {
-        $data = json_decode(file_get_contents(database_path(self::FILE)), true, flags: JSON_THROW_ON_ERROR);
+        $data = $this->read(self::FILE);
+        $overrides = $this->read(self::OVERRIDES);
 
         $muscles = Muscle::pluck('id', 'slug');
         $equipment = Equipment::pluck('id', 'slug');
         $zones = BodyZone::pluck('id', 'slug');
 
-        DB::transaction(function () use ($data, $muscles, $equipment, $zones) {
+        DB::transaction(function () use ($data, $overrides, $muscles, $equipment, $zones) {
             foreach ($data as $item) {
+                $item = array_merge($item, $overrides[(string) $item['source_id']] ?? []);
+
                 $exercise = Exercise::updateOrCreate(
                     ['source' => $item['source'], 'source_id' => $item['source_id']],
                     collect($item)->only([
@@ -44,5 +49,10 @@ class ExerciseSeeder extends Seeder
                 $exercise->bodyZones()->sync(collect($item['body_zones'])->map(fn ($s) => $zones[$s]));
             }
         });
+    }
+
+    private function read(string $file): array
+    {
+        return json_decode(file_get_contents(database_path($file)), true, flags: JSON_THROW_ON_ERROR);
     }
 }
